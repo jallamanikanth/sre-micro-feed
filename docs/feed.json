@@ -1,5 +1,50 @@
 [
   {
+    "title": "OpenAI and Cisco introduce Shirudo",
+    "source": "OpenAI News",
+    "link": "https://openai.com/index/introducing-shirudo",
+    "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
+    "ai": false,
+    "added": "2026-11-29T16:24:38+00:00",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/5K7gFDr3r8vgjdIcsW6RVY/aba5325ce7902e5d1499b907f8e78f0b/shirudo-partner-logos-landscape-2x.png?w=1600&amp;h=900&amp;fit=fill"
+  },
+  {
+    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+    "source": "Hugging Face - Blog",
+    "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+    "summary": "(no preview available)",
+    "ai": false,
+    "added": "2026-11-29T16:24:38+00:00",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/67289c93ff90038d9a6e5675/tbIvyMSISXCm64WYP3atl.png"
+  },
+  {
+    "title": "Connected intelligence for in-house legal",
+    "source": "OpenAI News",
+    "link": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+    "summary": "Watch OpenAI\u2019s Stacey Wang and Craig Bruney, Mary O\u2019Carroll of LECG, and Cooley\u2019s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
+    "ai": false,
+    "added": "2026-11-29T16:24:38+00:00",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/40q0vnGDp1zwWuJrVjXtu6/79ebb13b84e11ce1711a27adfd6ffafe/connected-intelligence-for-in-house-legal-cover.png?w=1600&amp;h=900&amp;fit=fill"
+  },
+  {
+    "title": "Holding the Door for Agents",
+    "source": "The Fly Blog",
+    "link": "https://fly.io/blog/holding-the-door-for-agents/",
+    "summary": "The agents, man. They\u2019re everywhere. At least 55% of deployments to Fly.io are now performed by agents. Bots passed humans in web traffic for the first time this year, mostly driven by the surge in agent use. Just a year ago, Cursor had 2.5x as many...",
+    "ai": false,
+    "added": "2026-11-29T16:24:38+00:00",
+    "image": "https://fly.io/blog/holding-the-door-for-agents/assets/bird-bouncer-checking-invitations-at-a-party-door-fc60.webp"
+  },
+  {
+    "title": "Introducing Search for Agents",
+    "source": "Cloudflare Blog",
+    "link": "https://blog.cloudflare.com/search-for-agents/",
+    "summary": "Flip one toggle to make your site searchable by AI agents \u2014 complete with automatic content indexing, a discoverable search API, and native HTTP QUERY support.",
+    "ai": false,
+    "added": "2026-11-29T16:24:38+00:00",
+    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M87EHBMCJY691A3ADBXCMG6A.png"
+  },
+  {
     "title": "Course: Observability 101: Metrics",
     "source": "iximiuz Labs \u2014 All new posts",
     "link": "https://labs.iximiuz.com/courses/observability-101",
@@ -493,50 +538,5 @@
     "ai": false,
     "added": "2026-11-20T16:16:34+00:00",
     "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/19/ARCHBLOG-1783-featured-image.png"
-  },
-  {
-    "title": "Resilience testing your agents on Amazon Bedrock AgentCore",
-    "source": "AWS Architecture Blog",
-    "link": "https://aws.amazon.com/blogs/architecture/resilience-testing-your-agents-on-amazon-bedrock-agentcore/",
-    "summary": "When an AI agent's tools fail or return corrupted data, does it fail safe or confidently fabricate an answer? Learn how to inject tool-level faults (cancelled calls, corrupted responses, stripped fields) into a Strands agent on Amazon Bedrock AgentCore using...",
-    "ai": false,
-    "added": "2026-11-19T16:40:23+00:00",
-    "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/13/ARCHBLOG-1610-featured-image.png"
-  },
-  {
-    "title": "Aderant modernizes analytics data pipeline with Apache Iceberg and AWS Lambda",
-    "source": "AWS Architecture Blog",
-    "link": "https://aws.amazon.com/blogs/architecture/aderant-modernizes-analytics-data-pipeline-with-apache-iceberg-and-aws-lambda/",
-    "summary": "Learn how Aderant modernized the data pipeline behind its Stridyn legal analytics platform with Apache Iceberg, AWS Lambda, and AWS Glue, moving from 15-minute batch cycles to an event-driven medallion architecture that processes change data capture events in...",
-    "ai": false,
-    "added": "2026-11-19T16:40:23+00:00",
-    "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/12/ARCHBLOG-1673-featured-image.png"
-  },
-  {
-    "title": "The Invisible Systems: What Happens Between Services",
-    "source": "ByteByteGo Newsletter",
-    "link": "https://blog.bytebytego.com/p/the-invisible-systems-what-happens",
-    "summary": "When you draw a system architecture diagram, services are often shown as boxes, and arrows between them show the communication pathways.",
-    "ai": false,
-    "added": "2026-11-19T16:40:23+00:00",
-    "image": ""
-  },
-  {
-    "title": "How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models",
-    "source": "Engineering at Meta",
-    "link": "https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/",
-    "summary": "Our previous post in this series introduced the Ranking Engineer Agent (REA), an autonomous system that generates hypotheses, designs experiments, and proves new machine learning (ML) techniques on ads ranking models. Now, we\u2019re sharing how we propagate...",
-    "ai": false,
-    "added": "2026-11-19T16:40:23+00:00",
-    "image": "https://engineering.fb.com/wp-content/uploads/2026/11/Meta-Scaling-Techniques-image-2-2.png"
-  },
-  {
-    "title": "The recommended GitLab configuration for agentic engineering",
-    "source": "GitLab",
-    "link": "https://about.gitlab.com/blog/recommended-config-for-agentic-engineering/",
-    "summary": "Agents keep getting better at more than drafting code. Teams already use them to move work through review, repair pipelines, and push changes toward merge. That speed only helps if every change is based on the software lifecycle context that lives in a...",
-    "ai": false,
-    "added": "2026-11-19T16:40:23+00:00",
-    "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/f_auto,q_auto/Blog/Hero%20Images/c777a16dc08cba72f38ebe3ffd8dc3d7"
   }
 ]
