@@ -1,5 +1,50 @@
 [
   {
+    "title": "How to choose the next safe step in application modernization",
+    "source": "The GitHub Blog",
+    "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+    "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog .",
+    "ai": false,
+    "added": "2026-12-02T04:46:15+00:00",
+    "image": "https://blog.github.com/wp-content/uploads/2026/11/38b3dc4817bfb01261d608e093dda2cdf3392f0886a14b95208bc6f1cd49e58d-1920x1080-1.png"
+  },
+  {
+    "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
+    "source": "Kubernetes Blog",
+    "link": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
+    "summary": "I work on latency-sensitive AI inference services, where understanding why requests slow down matters. CPU utilization is one of the first things I check when investigating performance issues. But it doesn't tell me whether workloads are waiting for CPU time....",
+    "ai": false,
+    "added": "2026-12-02T04:46:15+00:00",
+    "image": ""
+  },
+  {
+    "title": "How Pinterest Built LLM-Powered Search in 20 Languages With Minimal Training",
+    "source": "ByteByteGo Newsletter",
+    "link": "https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search",
+    "summary": "In this article, we\u2019ll try to understand the design behind this approach.",
+    "ai": false,
+    "added": "2026-12-02T04:46:15+00:00",
+    "image": ""
+  },
+  {
+    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+    "source": "The GitHub Blog",
+    "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
+    "ai": false,
+    "added": "2026-12-02T04:46:15+00:00",
+    "image": "https://blog.github.com/wp-content/uploads/2026/11/85f849f54f3addc4e52244098b988f47a71aa707256a113882161675f9f1f1fe-1920x1080-1.png"
+  },
+  {
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "source": "Hugging Face - Blog",
+    "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "summary": "(no preview available)",
+    "ai": false,
+    "added": "2026-12-02T04:46:15+00:00",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/648aad9d4b0743d63f8b4c7f/OFJ9xeeZWJLjyj_G7Gh2e.png"
+  },
+  {
     "title": "How to verify your GitLab Duo Agent Platform sandbox rules",
     "source": "GitLab",
     "link": "https://about.gitlab.com/blog/verify-duo-agent-platform-sandbox-rules/",
@@ -493,50 +538,5 @@
     "ai": false,
     "added": "2026-11-21T20:59:08+00:00",
     "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/f_auto,q_auto/Blog/Hero%20Images/cc665174633e8036f70dfc372c6205f7"
-  },
-  {
-    "title": "How Bee implemented Zero Operator Access for personal AI on AWS",
-    "source": "AWS Architecture Blog",
-    "link": "https://aws.amazon.com/blogs/architecture/how-bee-implemented-zero-operator-access-for-personal-ai-on-aws/",
-    "summary": "Bee, an Amazon company, built a personal AI wearable with no mechanism for operators (Bee engineers, other Amazon employees, or AWS infrastructure operators) to access customer data. Learn how Bee uses Amazon EC2 instance attestation and the AWS Nitro System...",
-    "ai": false,
-    "added": "2026-11-21T15:28:37+00:00",
-    "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/19/ARCHBLOG-1627-featured-image.png"
-  },
-  {
-    "title": "How Country Road Group built a pattern-driven integration solution on AWS",
-    "source": "AWS Architecture Blog",
-    "link": "https://aws.amazon.com/blogs/architecture/how-country-road-group-built-a-pattern-driven-integration-solution-on-aws/",
-    "summary": "Country Road Group replaced Microsoft BizTalk with a pattern-driven, serverless integration platform on AWS. Learn how its Strategic Integration Platform works across four processing lanes, and get the open-source Enterprise Integration Patterns CDK library...",
-    "ai": false,
-    "added": "2026-11-21T15:28:37+00:00",
-    "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/17/ARCHBLOG-1635-featured-image.png"
-  },
-  {
-    "title": "How OpenAI\u2019s Performance Factory keeps ChatGPT fast",
-    "source": "OpenAI News",
-    "link": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-    "summary": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
-    "ai": false,
-    "added": "2026-11-21T15:28:37+00:00",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/1GmNPxrS3qwhYU0t43dsaa/0df53811b9acf8f9699ace630362f112/performance-factory-social.png?w=1600&amp;h=900&amp;fit=fill"
-  },
-  {
-    "title": "The best way to use your coding agents with GitLab",
-    "source": "GitLab",
-    "link": "https://about.gitlab.com/blog/coding-agents-with-gitlab/",
-    "summary": "Say you and your team already use Claude Code, Codex, Cursor, Devin, or OpenCode to write code. Maybe even more than one of them. What happens next depends on everyone\u2019s personal setup. Some have their agent review changes, watch CI pipelines and security...",
-    "ai": false,
-    "added": "2026-11-21T15:28:37+00:00",
-    "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/v1795111468/Blog/Hero%20Images/500c75b86d693447df458f2ba3a51f20.png"
-  },
-  {
-    "title": "Get started with Daybreak Blue",
-    "source": "OpenAI News",
-    "link": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-    "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-    "ai": false,
-    "added": "2026-11-21T15:28:37+00:00",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/3oycdkFjJTGZs3kPmqJXJx/e793dee688314652562a63782e000e77/daybreak-blue-social.png?w=1600&amp;h=900&amp;fit=fill"
   }
 ]
