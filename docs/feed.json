@@ -1,5 +1,50 @@
 [
   {
+    "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
+    "source": "Microsoft Azure Blog",
+    "link": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+    "summary": "Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue. The post From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026...",
+    "ai": false,
+    "added": "2026-12-03T09:14:51+00:00",
+    "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Next-Gen-Sovereign-Private-Cloud-1.jpg"
+  },
+  {
+    "title": "How LLMs See a Picture",
+    "source": "ByteByteGo Newsletter",
+    "link": "https://blog.bytebytego.com/p/how-llms-see-a-picture",
+    "summary": "In this article, we\u2019ll look at how LLMs see a picture.",
+    "ai": false,
+    "added": "2026-12-03T09:14:51+00:00",
+    "image": ""
+  },
+  {
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "source": "Hugging Face - Blog",
+    "link": "https://huggingface.co/blog/allenai/molmoweb2",
+    "summary": "(no preview available)",
+    "ai": false,
+    "added": "2026-12-03T09:14:51+00:00",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Tb7Gm0zs0ibw3PsL9fTyU.png"
+  },
+  {
+    "title": "Challenge: Find Out Why a Custom Falco Rule Stays Silent",
+    "source": "iximiuz Labs \u2014 All new posts",
+    "link": "https://labs.iximiuz.com/challenges/falco-custom-rule-never-alerts-3b7aa775",
+    "summary": "Scenario The cluster has a single node, cplane-01 , and Falco runs on it with the modern eBPF driver. The security team added a custom rule for interactive shells in Pods in /etc/falco/rules.d/interactive-shells.yaml : - rule: Interactive Shell in Pod desc:...",
+    "ai": false,
+    "added": "2026-12-03T09:14:51+00:00",
+    "image": "https://labs.iximiuz.com/cdn-cgi/image/width=1200,quality=80,fit=scale-down,format=auto/content/files/challenges/falco-custom-rule-never-alerts-3b7aa775/__static__/cover.png?v=1796210661802"
+  },
+  {
+    "title": "Shell Gym: Kubernetes Gym: Install and Manage Helm Releases",
+    "source": "iximiuz Labs \u2014 All new posts",
+    "link": "https://labs.iximiuz.com/shell-gyms/helm-releases-3fecb4c6",
+    "summary": "Helm exercises for chart repositories, installs with values, upgrades, rollbacks and uninstalls.",
+    "ai": false,
+    "added": "2026-12-03T09:14:51+00:00",
+    "image": "https://labs.iximiuz.com/og/image/shell-gyms/helm-releases-3fecb4c6/e2200e53.png"
+  },
+  {
     "title": "How to choose the next safe step in application modernization",
     "source": "The GitHub Blog",
     "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
@@ -493,50 +538,5 @@
     "ai": false,
     "added": "2026-11-22T15:29:16+00:00",
     "image": "https://labs.iximiuz.com/cdn-cgi/image/width=1200,quality=80,fit=scale-down,format=auto/content/files/challenges/create-custom-resource-definition-and-verify-kubernetes-api-5be4e6d7/__static__/cover.png?v=1795102460112"
-  },
-  {
-    "title": "Deploying Daybreak Red",
-    "source": "OpenAI News",
-    "link": "https://openai.com/business/learn/deploying-daybreak-red",
-    "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-    "ai": false,
-    "added": "2026-11-21T20:59:08+00:00",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/3oYqbsFOI2UIoDU3S2uqWu/0611437db2ca3c09777cb5ef36c2a812/deploying-daybreak-red-social.png?w=1600&amp;h=900&amp;fit=fill"
-  },
-  {
-    "title": "How United Airlines streams database changes to Apache Iceberg with Amazon Data Firehose",
-    "source": "AWS Architecture Blog",
-    "link": "https://aws.amazon.com/blogs/architecture/how-united-airlines-streams-database-changes-to-apache-iceberg-with-amazon-data-firehose/",
-    "summary": "United Airlines built a near-real-time change data capture pipeline that replicates reference data from Amazon Aurora MySQL to open Apache Iceberg tables using AWS DMS, Amazon Kinesis Data Streams, and Amazon Data Firehose. This post shows how to reproduce...",
-    "ai": false,
-    "added": "2026-11-21T20:59:08+00:00",
-    "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/11/16/ARCHBLOG-1326-featured-image.png"
-  },
-  {
-    "title": "Agentic engineering with GitLab and your local agent: A walkthrough",
-    "source": "GitLab",
-    "link": "https://about.gitlab.com/blog/agentic-engineering-walkthrough/",
-    "summary": "You can build an agentic engineering environment to drive greater automation throughout your workflow. How? Start in the harness you already use and connect to GitLab Duo Agent Platform once with a skill. Longer, repository-aware workflows run on GitLab, and...",
-    "ai": false,
-    "added": "2026-11-21T20:59:08+00:00",
-    "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/f_auto,q_auto/Blog/Hero%20Images/c777a16dc08cba72f38ebe3ffd8dc3d7"
-  },
-  {
-    "title": "When Can You Ship on Offline Evals Alone?",
-    "source": "Spotify Engineering",
-    "link": "https://engineering.atspotify.com/2026/11/when-can-you-ship-on-offline-evals-alone/",
-    "summary": "TL;DR Teams building AI features want to skip slow A/B tests and decide from offline evals alone. This post... The post When Can You Ship on Offline Evals Alone? appeared first on Spotify Engineering .",
-    "ai": false,
-    "added": "2026-11-21T20:59:08+00:00",
-    "image": "https://images.ctfassets.net/p762jor363g1/4w1jduYhnyiLjUjI8Ar3ZH/e354d444350d376d11dbde38a9213272/2.1__1_.png"
-  },
-  {
-    "title": "Turn Slack conversations into trusted software, faster",
-    "source": "GitLab",
-    "link": "https://about.gitlab.com/blog/gitlab-slack-integration-for-software-factory/",
-    "summary": "Most software starts as a conversation: a customer requests a new capability, a product manager weighs it against the roadmap, an engineer checks feasibility, and a security lead asks what it touches. Then someone has to turn it into work. They reread the...",
-    "ai": false,
-    "added": "2026-11-21T20:59:08+00:00",
-    "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/f_auto,q_auto/Blog/Hero%20Images/cc665174633e8036f70dfc372c6205f7"
   }
 ]

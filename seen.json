@@ -463,5 +463,10 @@
   "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
   "https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search",
   "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-  "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
+  "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+  "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+  "https://blog.bytebytego.com/p/how-llms-see-a-picture",
+  "https://huggingface.co/blog/allenai/molmoweb2",
+  "https://labs.iximiuz.com/challenges/falco-custom-rule-never-alerts-3b7aa775",
+  "https://labs.iximiuz.com/shell-gyms/helm-releases-3fecb4c6"
 ]
