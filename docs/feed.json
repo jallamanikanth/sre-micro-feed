@@ -1,5 +1,50 @@
 [
   {
+    "title": "How to deploy AI Gateway for Duo Agent Platform with Amazon Bedrock",
+    "source": "GitLab",
+    "link": "https://about.gitlab.com/blog/deploy-ai-gateway-duo-agent-platform/",
+    "summary": "Concept / Topic: Deploying self-hosted GitLab AI Gateway with Amazon Bedrock on AWS EC2.\nHow it works: An EC2 container routes GitLab model requests to Bedrock via bidirectional TLS and IAM roles.\nKey Takeaway / Skill learned: How to configure the gateway and avoid common TLS, runner tag, and timeout issues.\nCategory: AI & SRE",
+    "ai": true,
+    "added": "2026-12-04T22:38:55+00:00",
+    "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/v1773856365/gsx2c0vqlswox3ldmq88.jpg"
+  },
+  {
+    "title": "Expanding AI access for California\u2019s public servants",
+    "source": "OpenAI News",
+    "link": "https://openai.com/index/expanding-ai-access-california-government",
+    "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "ai": false,
+    "added": "2026-12-04T22:38:55+00:00",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&amp;h=900&amp;fit=fill"
+  },
+  {
+    "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+    "source": "Engineering at Meta",
+    "link": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+    "summary": "Meta Long Memory Search Modeling is Meta\u2019s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented...",
+    "ai": false,
+    "added": "2026-12-04T22:38:55+00:00",
+    "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Meta-Long-Memory-Search-Modeling.png"
+  },
+  {
+    "title": "Commitment tuning: Training reasoning models without annotated rationales",
+    "source": "The latest research from Google",
+    "link": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+    "summary": "General Science",
+    "ai": false,
+    "added": "2026-12-04T22:38:55+00:00",
+    "image": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg"
+  },
+  {
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "source": "Hugging Face - Blog",
+    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "summary": "(no preview available)",
+    "ai": false,
+    "added": "2026-12-04T22:38:55+00:00",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png"
+  },
+  {
     "title": "GitLab named a Leader in The Forrester Wave: DevOps Platforms, Q4 2026",
     "source": "GitLab",
     "link": "https://about.gitlab.com/blog/gitlab-forrester-devops-wave-2026/",
@@ -493,50 +538,5 @@
     "ai": false,
     "added": "2026-11-23T19:22:48+00:00",
     "image": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg"
-  },
-  {
-    "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations",
-    "source": "Microsoft Azure Blog",
-    "link": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
-    "summary": "At Microsoft Ignite 2026, we\u2019ll showcase what\u2019s possible when models, silicon, and cloud infrastructure converge into a single, co-engineered system. By tuning the entire stack, and introducing new capabilities across isolated execution, networking, context...",
-    "ai": false,
-    "added": "2026-11-22T21:09:30+00:00",
-    "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Azure-2_Social-Preview.jpg"
-  },
-  {
-    "title": "Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era",
-    "source": "Microsoft Azure Blog",
-    "link": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/",
-    "summary": "Azure Cobalt 200 VMs bring improved performance and efficiency to cloud-native applications, databases, developer tools, and agentic AI workloads. The post Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era appeared...",
-    "ai": false,
-    "added": "2026-11-22T21:09:30+00:00",
-    "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Azure_Cobalt200_Social-Preview.jpg"
-  },
-  {
-    "title": "Challenge: Connect a Local Container Registry to a kind Cluster",
-    "source": "iximiuz Labs \u2014 All new posts",
-    "link": "https://labs.iximiuz.com/challenges/docker-networking-connect-local-registry-to-kind-cluster",
-    "summary": "The kind tool runs local Kubernetes clusters in Docker containers, with one container per node. To make locally built images available to a kind cluster, you can run a local registry on the same Docker host. You push images to the registry from the host, and...",
-    "ai": false,
-    "added": "2026-11-22T21:09:30+00:00",
-    "image": "https://labs.iximiuz.com/og/image/challenges/docker-networking-connect-local-registry-to-kind-cluster/6e7392a6.png"
-  },
-  {
-    "title": "Scheduling the removal of the kube-proxy IPVS backend",
-    "source": "Kubernetes Blog",
-    "link": "https://kubernetes.io/blog/2026/11/16/ipvs-removal/",
-    "summary": "The ipvs backend for kube-proxy was an experiment in providing a service proxy implementation with better performance than the iptables backend. While it succeeded in that goal, the kernel IPVS API has turned out to be a bad match for the Kubernetes Services...",
-    "ai": false,
-    "added": "2026-11-22T21:09:30+00:00",
-    "image": ""
-  },
-  {
-    "title": "Perplexity and Intelligence",
-    "source": "OpenAI News",
-    "link": "https://openai.com/index/perplexity-and-intelligence",
-    "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-    "ai": false,
-    "added": "2026-11-22T21:09:30+00:00",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/6rIIhCRSKrhIfe385Onmcz/aca2d190553c62fd5d49efb5d5ce1eb6/perplexity-and-intelligence-social.png?w=1600&amp;h=900&amp;fit=fill"
   }
 ]
