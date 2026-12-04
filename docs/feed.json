@@ -1,5 +1,50 @@
 [
   {
+    "title": "GitLab named a Leader in The Forrester Wave: DevOps Platforms, Q4 2026",
+    "source": "GitLab",
+    "link": "https://about.gitlab.com/blog/gitlab-forrester-devops-wave-2026/",
+    "summary": "GitLab has been named a Leader in The Forrester Wave\u2122: DevOps Platforms, Q4 2026, receiving the highest possible scores in the criteria we believe critical to scaling AI-assisted software delivery, including security capabilities, policy and governance,...",
+    "ai": false,
+    "added": "2026-12-04T08:45:25+00:00",
+    "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/v1749666262/Blog/Hero%20Images/default-blog-image.png"
+  },
+  {
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "source": "OpenAI News",
+    "link": "https://openai.com/business/customer-stories/intuit",
+    "summary": "NightFalcon combines Intuit\u2019s business context with OpenAI\u2019s cyber capabilities to automate investigations and guide remediation.",
+    "ai": false,
+    "added": "2026-12-04T08:45:25+00:00",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&amp;h=900&amp;fit=fill"
+  },
+  {
+    "title": "Shell Gym: Kubernetes Gym: Kustomize",
+    "source": "iximiuz Labs \u2014 All new posts",
+    "link": "https://labs.iximiuz.com/shell-gyms/kustomize-cd5177e4",
+    "summary": "Exercises for Kustomize bases, overlays, overlay fields, generators and patches.",
+    "ai": false,
+    "added": "2026-12-04T08:45:25+00:00",
+    "image": "https://labs.iximiuz.com/og/image/shell-gyms/kustomize-cd5177e4/6b14491a.png"
+  },
+  {
+    "title": "Art of play in the age of AI",
+    "source": "The GitHub Blog",
+    "link": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+    "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here\u2019s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog .",
+    "ai": false,
+    "added": "2026-12-04T08:45:25+00:00",
+    "image": "https://blog.github.com/wp-content/uploads/2026/11/V2A4703-e1795546935752.jpg"
+  },
+  {
+    "title": "GitHub availability report: October 2026",
+    "source": "The GitHub Blog",
+    "link": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
+    "summary": "In October, we experienced eight incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: October 2026 appeared first on The GitHub Blog .",
+    "ai": false,
+    "added": "2026-12-04T08:45:25+00:00",
+    "image": "https://blog.github.com/wp-content/uploads/2025/08/wallpaper-generic-.png"
+  },
+  {
     "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
     "source": "Microsoft Azure Blog",
     "link": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
@@ -493,50 +538,5 @@
     "ai": false,
     "added": "2026-11-22T21:09:30+00:00",
     "image": "https://images.ctfassets.net/kftzwdyauwt9/6rIIhCRSKrhIfe385Onmcz/aca2d190553c62fd5d49efb5d5ce1eb6/perplexity-and-intelligence-social.png?w=1600&amp;h=900&amp;fit=fill"
-  },
-  {
-    "title": "EP234: Docker vs Kubernetes",
-    "source": "ByteByteGo Newsletter",
-    "link": "https://blog.bytebytego.com/p/ep234-docker-vs-kubernetes",
-    "summary": "Which one should we use?",
-    "ai": false,
-    "added": "2026-11-22T15:29:16+00:00",
-    "image": ""
-  },
-  {
-    "title": "Microsoft Ignite 2026: What\u2019s new in Azure, the platform purpose-built for AI",
-    "source": "Microsoft Azure Blog",
-    "link": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
-    "summary": "At Microsoft Ignite, we're sharing what's new across every layer of the platform. New capabilities spanning compute, storage, and networking let you run AI at scale with the control of your own infrastructure, without having to build, secure, and operate all...",
-    "ai": false,
-    "added": "2026-11-22T15:29:16+00:00",
-    "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Azure-Hero_Social-Preview.jpg"
-  },
-  {
-    "title": "Continuous improvement comes to Microsoft Foundry",
-    "source": "Microsoft Azure Blog",
-    "link": "https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/",
-    "summary": "Discover how continuous improvement in Microsoft Foundry helps organizations evaluate, optimize, and improve agents over time while keeping teams in control. The post Continuous improvement comes to Microsoft Foundry appeared first on Microsoft Azure Blog .",
-    "ai": false,
-    "added": "2026-11-22T15:29:16+00:00",
-    "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous-improvement-Azure-blog-hero-no-text-1920x1080-option-B-quieter-ribbon-RECOMMENDED-1.png"
-  },
-  {
-    "title": "Challenge: Fix a Node-Level Config File Without SSH Access",
-    "source": "iximiuz Labs \u2014 All new posts",
-    "link": "https://labs.iximiuz.com/challenges/fix-node-config-file-without-ssh-access-da928f2e",
-    "summary": "Scenario The platform team runs a small telemetry agent called lumen-agent in the lumen namespace. It runs on node-02 and reads its settings from /etc/lumen/agent.conf . The file exists only on the disk of node-02 . Nothing in the cluster stores a copy of it,...",
-    "ai": false,
-    "added": "2026-11-22T15:29:16+00:00",
-    "image": "https://labs.iximiuz.com/cdn-cgi/image/width=1200,quality=80,fit=scale-down,format=auto/content/files/challenges/fix-node-config-file-without-ssh-access-da928f2e/__static__/coverv3.png?v=1795110819137"
-  },
-  {
-    "title": "Challenge: Create a Custom Resource Definition and Verify It in the Kubernetes API",
-    "source": "iximiuz Labs \u2014 All new posts",
-    "link": "https://labs.iximiuz.com/challenges/create-custom-resource-definition-and-verify-kubernetes-api-5be4e6d7",
-    "summary": "Scenario Your team runs an internal platform that keeps website configurations in Kubernetes. The platform team wants a Website resource type, so that operators can create and list Website objects with the same tools they use for built-in resources such as...",
-    "ai": false,
-    "added": "2026-11-22T15:29:16+00:00",
-    "image": "https://labs.iximiuz.com/cdn-cgi/image/width=1200,quality=80,fit=scale-down,format=auto/content/files/challenges/create-custom-resource-definition-and-verify-kubernetes-api-5be4e6d7/__static__/cover.png?v=1795102460112"
   }
 ]
