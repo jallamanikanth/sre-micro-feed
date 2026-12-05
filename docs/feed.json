@@ -1,5 +1,50 @@
 [
   {
+    "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+    "source": "The Berkeley Artificial Intelligence Research Blog",
+    "link": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
+    "summary": "Many essential robotic manipulation tasks \u2013 ranging from food preparation to surgery and craftsmanship \u2013 remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operations (e.g. pick-and-place) where success...",
+    "ai": false,
+    "added": "2026-12-05T16:28:29+00:00",
+    "image": "https://bair.berkeley.edu/static/blog/peel/card.jpg"
+  },
+  {
+    "title": "BAIR at NeurIPS 2026",
+    "source": "The Berkeley Artificial Intelligence Research Blog",
+    "link": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
+    "summary": "--> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6\u201312, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9\u201313. BAIR faculty, postdocs and students will be presenting research at...",
+    "ai": false,
+    "added": "2026-12-05T16:28:29+00:00",
+    "image": "https://bair.berkeley.edu/static/blog/bair-at-neurips-2026/cover.jpg"
+  },
+  {
+    "title": "GitLab named a Leader in the 2026 Gartner Magic Quadrant for Application Security Testing",
+    "source": "GitLab",
+    "link": "https://about.gitlab.com/blog/gitlab-gartner-mq-ast-2026/",
+    "summary": "For the first time, Gartner has named GitLab a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Application Security Testing . GitLab was evaluated for Ability to Execute and Completeness of Vision . Download the report. This recognition follows GitLab's...",
+    "ai": false,
+    "added": "2026-12-05T16:28:29+00:00",
+    "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/v1796391731/xumpytdd944nbrdqmjlu.jpg"
+  },
+  {
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "source": "OpenAI News",
+    "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+    "ai": false,
+    "added": "2026-12-05T16:28:29+00:00",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&amp;h=900&amp;fit=fill"
+  },
+  {
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "source": "Hugging Face - Blog",
+    "link": "https://huggingface.co/blog/qwen4",
+    "summary": "(no preview available)",
+    "ai": false,
+    "added": "2026-12-05T16:28:29+00:00",
+    "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png"
+  },
+  {
     "title": "How to deploy AI Gateway for Duo Agent Platform with Amazon Bedrock",
     "source": "GitLab",
     "link": "https://about.gitlab.com/blog/deploy-ai-gateway-duo-agent-platform/",
@@ -493,50 +538,5 @@
     "ai": false,
     "added": "2026-11-24T18:59:08+00:00",
     "image": ""
-  },
-  {
-    "title": "Kubernetes v1.38 Sneak Peek",
-    "source": "Kubernetes Blog",
-    "link": "https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/",
-    "summary": "As we get closer to the release date for Kubernetes v1.38, the project develops and matures, features may be deprecated, removed, or replaced with better ones for the project's overall health. This blog post outlines some of the planned changes for the...",
-    "ai": false,
-    "added": "2026-11-23T19:22:48+00:00",
-    "image": ""
-  },
-  {
-    "title": "SRE Weekly Issue #544",
-    "source": "SRE WEEKLY",
-    "link": "https://sreweekly.com/sre-weekly-issue-544/",
-    "summary": "View on sreweekly.com A message from our sponsor, JAMS Software: Our support team moved its on-call off PagerDuty in under an hour. JAMS Incident Management checks your PagerDuty account read-only, then imports: schedules, rotations, and overrides escalation...",
-    "ai": false,
-    "added": "2026-11-23T19:22:48+00:00",
-    "image": ""
-  },
-  {
-    "title": "SRE Weekly Issue #544",
-    "source": "SRE WEEKLY",
-    "link": "https://sreweekly.com/sre-weekly-issue-544/",
-    "summary": "View on sreweekly.com A message from our sponsor, JAMS Software: Our support team moved its on-call off PagerDuty in under an hour. JAMS Incident Management checks your PagerDuty account read-only, then imports: schedules, rotations, and overrides escalation...",
-    "ai": false,
-    "added": "2026-11-23T19:22:48+00:00",
-    "image": ""
-  },
-  {
-    "title": "How to build and maintain an agentic evaluation",
-    "source": "Hugging Face - Blog",
-    "link": "https://huggingface.co/blog/agentic-evals",
-    "summary": "(no preview available)",
-    "ai": false,
-    "added": "2026-11-23T19:22:48+00:00",
-    "image": "https://huggingface.co/blog/assets/agentic-evals/thumbnail.png"
-  },
-  {
-    "title": "Supercharging transformer residual connections",
-    "source": "The latest research from Google",
-    "link": "https://research.google/blog/supercharging-transformer-residual-connections/",
-    "summary": "Algorithms & Theory",
-    "ai": false,
-    "added": "2026-11-23T19:22:48+00:00",
-    "image": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg"
   }
 ]
