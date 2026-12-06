@@ -1,5 +1,50 @@
 [
   {
+    "title": "Tutorial: Why Deleting a File Doesn't Free the Disk: Inodes, File Descriptors, and truncate",
+    "source": "iximiuz Labs \u2014 All new posts",
+    "link": "https://labs.iximiuz.com/tutorials/why-deleting-a-file-does-not-free-the-disk-ff790be0",
+    "summary": "You delete a 5 GB log file to free up a full disk, and df still shows 100%. This happens on real servers, and the reason is in how Linux stores files and how processes use them. In this tutorial, you will follow a file from its name to its data on the disk....",
+    "ai": false,
+    "added": "2026-12-06T16:29:18+00:00",
+    "image": "https://labs.iximiuz.com/og/image/tutorials/why-deleting-a-file-does-not-free-the-disk-ff790be0/21755868.png"
+  },
+  {
+    "title": "Fantastic ML Discoveries and Where to Find Them",
+    "source": "The Berkeley Artificial Intelligence Research Blog",
+    "link": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+    "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap...",
+    "ai": false,
+    "added": "2026-12-06T16:29:18+00:00",
+    "image": "https://bair.berkeley.edu/static/blog/fantasticml/social-card.jpg"
+  },
+  {
+    "title": "Challenge: Free Up Disk Space on a Docker Host Without Downtime",
+    "source": "iximiuz Labs \u2014 All new posts",
+    "link": "https://labs.iximiuz.com/challenges/free-up-disk-space-docker-host-aca7debb",
+    "summary": "It is the first day of a big sale. The whole shop runs on a single server as a handful of Docker containers. Around noon, customers start reporting that they cannot log in or add items to their carts. The developers tell you that every write to Redis fails...",
+    "ai": false,
+    "added": "2026-12-06T16:29:18+00:00",
+    "image": "https://labs.iximiuz.com/og/image/challenges/free-up-disk-space-docker-host-aca7debb/7b2cb34d.png"
+  },
+  {
+    "title": "EP235: Classic RAG, GraphRAG & Agentic RAG",
+    "source": "ByteByteGo Newsletter",
+    "link": "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic",
+    "summary": "Over to you: Do you think GraphRAG or Agentic RAG is worth the additional complexity?",
+    "ai": false,
+    "added": "2026-12-06T16:29:18+00:00",
+    "image": ""
+  },
+  {
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "source": "OpenAI News",
+    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST\u2019s post-quantum standards, which are unaffected.",
+    "ai": false,
+    "added": "2026-12-06T16:29:18+00:00",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&amp;h=900&amp;fit=fill"
+  },
+  {
     "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
     "source": "The Berkeley Artificial Intelligence Research Blog",
     "link": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
@@ -493,50 +538,5 @@
     "ai": false,
     "added": "2026-11-25T18:04:06+00:00",
     "image": "https://huggingface.co/blog/assets/inkling-2-mini-inference-hillclimb/thumbnail.png"
-  },
-  {
-    "title": "GitLab Dedicated: A go-live guide",
-    "source": "GitLab",
-    "link": "https://about.gitlab.com/blog/gitlab-dedicated-a-go-live-guide/",
-    "summary": "GitLab Dedicated is a single-tenant SaaS solution that is fully isolated, deployed in your preferred AWS cloud region, and hosted and maintained by GitLab. GitLab Dedicated and compliance covers why regulated organizations choose a single-tenant instance...",
-    "ai": false,
-    "added": "2026-11-24T18:59:08+00:00",
-    "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/v1795444831/a9m63gtamzaligza1fpp.svg"
-  },
-  {
-    "title": "Building a secure foundation for AI on Kubernetes with HashiCorp Vault",
-    "source": "HashiCorp Blog",
-    "link": "https://www.hashicorp.com/blog/building-a-secure-foundation-for-ai-on-kubernetes-with-hashicorp-vault",
-    "summary": "As AI goes cloud native, learn how HashiCorp Vault helps secure Kubernetes data, workload trust, certificates, and application credentials.",
-    "ai": false,
-    "added": "2026-11-24T18:59:08+00:00",
-    "image": ""
-  },
-  {
-    "title": "Terraform introduces tfpolicy support for Stacks, SCIM support, and more",
-    "source": "HashiCorp Blog",
-    "link": "https://www.hashicorp.com/blog/terraform-introduces-tfpolicy-support-for-stacks-scim-support-and-more",
-    "summary": "HCP Terraform and Terraform Enterprise enhance orchestration, AI-ready workflows, and governance to help teams scale infrastructure securely and efficiently.",
-    "ai": false,
-    "added": "2026-11-24T18:59:08+00:00",
-    "image": ""
-  },
-  {
-    "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
-    "source": "Hugging Face - Blog",
-    "link": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-    "summary": "(no preview available)",
-    "ai": false,
-    "added": "2026-11-24T18:59:08+00:00",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/M70tUMNd7N4KO5QGI37YZ.png"
-  },
-  {
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "source": "OpenAI News",
-    "link": "https://openai.com/index/ifood",
-    "summary": "(no preview available)",
-    "ai": false,
-    "added": "2026-11-24T18:59:08+00:00",
-    "image": ""
   }
 ]
