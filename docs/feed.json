@@ -1,5 +1,50 @@
 [
   {
+    "title": "How IBM automated IAM access key governance at enterprise scale",
+    "source": "AWS Architecture Blog",
+    "link": "https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/",
+    "summary": "IBM's Hyperscaler Center of Excellence built an automated IAM access key governance lifecycle that brought compliance from 49.3% to 100% across more than 200 AWS accounts in 26 days, with over half of non-compliant keys rotated voluntarily before enforcement....",
+    "ai": false,
+    "added": "2026-12-07T20:55:03+00:00",
+    "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/12/03/ARCHBLOG-1663-featured-image.png"
+  },
+  {
+    "title": "How Bajaj General Insurance achieved sub-second log search with Amazon OpenSearch Service",
+    "source": "AWS Architecture Blog",
+    "link": "https://aws.amazon.com/blogs/architecture/how-bajaj-general-insurance-achieved-sub-second-log-search-with-amazon-opensearch-service/",
+    "summary": "Bajaj General Insurance modernized its centralized observability platform with Amazon OpenSearch Service, moving off a 15 TB PostgreSQL backend. Learn how tiered storage, Amazon ElastiCache for Redis, and OpenSearch Dashboards cut log search from tens of...",
+    "ai": false,
+    "added": "2026-12-07T20:55:03+00:00",
+    "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/08/21/ARCHBLOG-1585-featured-image.png"
+  },
+  {
+    "title": "SRE Weekly Issue #546",
+    "source": "SRE WEEKLY",
+    "link": "https://sreweekly.com/sre-weekly-issue-546/",
+    "summary": "View on sreweekly.com A message from our sponsor, JAMS Software: Atlassian ends Opsgenie support on April 5, 2027. Run JAMS Incident Management next to Opsgenie and confirm every page lands before you switch: voice, SMS, push, email, Slack, and Teams...",
+    "ai": false,
+    "added": "2026-12-07T20:55:03+00:00",
+    "image": ""
+  },
+  {
+    "title": "SRE Weekly Issue #546",
+    "source": "SRE WEEKLY",
+    "link": "https://sreweekly.com/sre-weekly-issue-546/",
+    "summary": "View on sreweekly.com A message from our sponsor, JAMS Software: Atlassian ends Opsgenie support on April 5, 2027. Run JAMS Incident Management next to Opsgenie and confirm every page lands before you switch: voice, SMS, push, email, Slack, and Teams...",
+    "ai": false,
+    "added": "2026-12-07T20:55:03+00:00",
+    "image": ""
+  },
+  {
+    "title": "What Is Machine Unlearning And How It Works",
+    "source": "ByteByteGo Newsletter",
+    "link": "https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how",
+    "summary": "In this article, we\u2019re going to look at what machine unlearning is and how it works.",
+    "ai": false,
+    "added": "2026-12-07T20:55:03+00:00",
+    "image": ""
+  },
+  {
     "title": "Tutorial: Why Deleting a File Doesn't Free the Disk: Inodes, File Descriptors, and truncate",
     "source": "iximiuz Labs \u2014 All new posts",
     "link": "https://labs.iximiuz.com/tutorials/why-deleting-a-file-does-not-free-the-disk-ff790be0",
@@ -493,50 +538,5 @@
     "ai": false,
     "added": "2026-11-26T17:49:21+00:00",
     "image": "https://images.ctfassets.net/kftzwdyauwt9/318YLaAKlMKQFzOdMutjeX/8b6e4e516fd1a7894c97318838f43a0f/searching-for-distant-planets-with-astra-social.png?w=1600&amp;h=900&amp;fit=fill"
-  },
-  {
-    "title": "Tutorial: Can One VM Really Host 15 Million Web Servers?",
-    "source": "iximiuz Labs \u2014 All new posts",
-    "link": "https://labs.iximiuz.com/tutorials/15-million-web-servers-on-one-vm-87084d2a",
-    "summary": "This is not my original work; all credit goes to the author of 15 million web servers on one VM , a very cool article that I wanted to have a one-click environment to play through (just since some of the commands are very low level and I didn't wanna risk...",
-    "ai": false,
-    "added": "2026-11-25T18:04:06+00:00",
-    "image": "https://labs.iximiuz.com/cdn-cgi/image/width=1200,quality=80,fit=scale-down,format=auto/content/files/tutorials/15-million-web-servers-on-one-vm-87084d2a/__static__/cover.png?v=1795600150856"
-  },
-  {
-    "title": "Verifiable Social Reasoning for LLM Assistants",
-    "source": "The latest research from Google",
-    "link": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
-    "summary": "Generative AI",
-    "ai": false,
-    "added": "2026-11-25T18:04:06+00:00",
-    "image": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg"
-  },
-  {
-    "title": "Nomad in 2026: A Year of Scale, Security, and Ecosystem Velocity",
-    "source": "HashiCorp Blog",
-    "link": "https://www.hashicorp.com/blog/nomad-in-2026-a-year-of-scale-security-and-ecosystem-velocity",
-    "summary": "From the milestone release of Nomad 2.0 to the latest Nomad 2.1 capabilities, a look at how engineering advancements across Core Platform, Drivers, Autoscaler, and Terraform empower modern infrastructure teams.",
-    "ai": false,
-    "added": "2026-11-25T18:04:06+00:00",
-    "image": ""
-  },
-  {
-    "title": "An Indic Voice Agent with CUGA",
-    "source": "Hugging Face - Blog",
-    "link": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-    "summary": "(no preview available)",
-    "ai": false,
-    "added": "2026-11-25T18:04:06+00:00",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/67fe070a4e8cc28ba346f53c/-QNcrxSDbjI8VOCBlhi-C.png"
-  },
-  {
-    "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-    "source": "Hugging Face - Blog",
-    "link": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-    "summary": "(no preview available)",
-    "ai": false,
-    "added": "2026-11-25T18:04:06+00:00",
-    "image": "https://huggingface.co/blog/assets/inkling-2-mini-inference-hillclimb/thumbnail.png"
   }
 ]
