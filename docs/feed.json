@@ -1,5 +1,50 @@
 [
   {
+    "title": "Skill Path: Manage Disk Space on a Docker Host",
+    "source": "iximiuz Labs \u2014 All new posts",
+    "link": "https://labs.iximiuz.com/skill-paths/manage-docker-host-disk-space-9ef1b1fd",
+    "summary": "This skill path follows one incident step by step. A small online shop runs as Docker containers on a single server, and in the middle of a big sale, the server runs out of disk space. You'll start with the Linux basics behind the incident and learn why...",
+    "ai": false,
+    "added": "2026-12-08T19:38:43+00:00",
+    "image": "https://labs.iximiuz.com/og/image/skill-paths/manage-docker-host-disk-space-9ef1b1fd/c2800ce4.png"
+  },
+  {
+    "title": "How Meltwater boosted Elasticsearch performance with AWS Graviton4",
+    "source": "AWS Architecture Blog",
+    "link": "https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/",
+    "summary": "Meltwater migrated the warm tier of its 300+ node Elasticsearch cluster from Intel I3en to AWS Graviton4-based Amazon EC2 I8ge instances, achieving more than 2x performance with fewer nodes, lower cost, and zero code changes. Learn the migration approach,...",
+    "ai": false,
+    "added": "2026-12-08T19:38:43+00:00",
+    "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/12/01/ARCHBLOG-1752-featured-image.png"
+  },
+  {
+    "title": "How Can a Small LLM Outsmart a Bigger Model",
+    "source": "ByteByteGo Newsletter",
+    "link": "https://blog.bytebytego.com/p/how-can-a-small-llm-outsmart-a-bigger",
+    "summary": "How can a smaller model do so? How can we help a model use its limited capacity in an effective manner? This is what we\u2019re going to understand in this article.",
+    "ai": false,
+    "added": "2026-12-08T19:38:43+00:00",
+    "image": ""
+  },
+  {
+    "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+    "source": "Netflix TechBlog - Medium",
+    "link": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
+    "summary": "By Colin Gray , Qianwei Shen , Yan Yang Opening Scene The Netflix ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity...",
+    "ai": false,
+    "added": "2026-12-08T19:38:43+00:00",
+    "image": ""
+  },
+  {
+    "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+    "source": "Netflix TechBlog - Medium",
+    "link": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
+    "summary": "By Colin Gray , Qianwei Shen , Yan Yang Opening Scene The Netflix ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity...",
+    "ai": false,
+    "added": "2026-12-08T19:38:43+00:00",
+    "image": ""
+  },
+  {
     "title": "How IBM automated IAM access key governance at enterprise scale",
     "source": "AWS Architecture Blog",
     "link": "https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/",
@@ -493,50 +538,5 @@
     "ai": false,
     "added": "2026-11-27T17:33:37+00:00",
     "image": "https://images.ctfassets.net/kftzwdyauwt9/2DH2aby1xmlzvADCraI7Xi/bbe8b8956578492f2c3fd7326ecbd9e1/intentful-dots-social-c.png?w=1600&amp;h=900&amp;fit=fill"
-  },
-  {
-    "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-    "source": "Hugging Face - Blog",
-    "link": "https://huggingface.co/blog/training-swarms",
-    "summary": "(no preview available)",
-    "ai": false,
-    "added": "2026-11-26T17:49:21+00:00",
-    "image": "https://huggingface.co/blog/assets/training-swarms/thumbnail.png"
-  },
-  {
-    "title": "The Life of a Database Row: What Really Happens Behind the Scenes",
-    "source": "ByteByteGo Newsletter",
-    "link": "https://blog.bytebytego.com/p/the-life-of-a-database-row-what-really",
-    "summary": "In this article, we\u2019ll look at the life of a row in the database with respect to these operations.",
-    "ai": false,
-    "added": "2026-11-26T17:49:21+00:00",
-    "image": ""
-  },
-  {
-    "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-    "source": "Hugging Face - Blog",
-    "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-    "summary": "(no preview available)",
-    "ai": false,
-    "added": "2026-11-26T17:49:21+00:00",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/6365c3f398da81987e2753f2/zArpuP9uLsLz9luMW0K2g.png"
-  },
-  {
-    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-    "source": "OpenAI News",
-    "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-    "ai": false,
-    "added": "2026-11-26T17:49:21+00:00",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/Eg5mCwwaA3KqnznOVCh0n/8e6deaef25fd508d9853ff86a95187c1/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities-social.png?w=1600&amp;h=900&amp;fit=fill"
-  },
-  {
-    "title": "Searching for distant planets with Astra",
-    "source": "OpenAI News",
-    "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
-    "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA\u2019s Kepler and TESS space telescopes.",
-    "ai": false,
-    "added": "2026-11-26T17:49:21+00:00",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/318YLaAKlMKQFzOdMutjeX/8b6e4e516fd1a7894c97318838f43a0f/searching-for-distant-planets-with-astra-social.png?w=1600&amp;h=900&amp;fit=fill"
   }
 ]
