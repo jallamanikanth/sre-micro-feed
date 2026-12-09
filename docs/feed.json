@@ -1,5 +1,50 @@
 [
   {
+    "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+    "source": "Cloudflare Blog",
+    "link": "https://blog.cloudflare.com/new-security-audit-skill/",
+    "summary": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we\u2019ve learned finding bugs at scale.",
+    "ai": false,
+    "added": "2026-12-09T22:36:36+00:00",
+    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E1GFQXRZM7QRQGZKB03H1B.png"
+  },
+  {
+    "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+    "source": "Cloudflare Blog",
+    "link": "https://blog.cloudflare.com/new-security-audit-skill/",
+    "summary": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we\u2019ve learned finding bugs at scale.",
+    "ai": false,
+    "added": "2026-12-09T22:36:36+00:00",
+    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E1GFQXRZM7QRQGZKB03H1B.png"
+  },
+  {
+    "title": "Creative coding from algoraves to quantum computing",
+    "source": "The GitHub Blog",
+    "link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+    "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
+    "ai": false,
+    "added": "2026-12-09T22:36:36+00:00",
+    "image": "https://blog.github.com/wp-content/uploads/2025/07/LinkedIn-Light-Mode-16x9-1.png"
+  },
+  {
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "source": "OpenAI News",
+    "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+    "ai": false,
+    "added": "2026-12-09T22:36:36+00:00",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&amp;h=900&amp;fit=fill"
+  },
+  {
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "source": "OpenAI News",
+    "link": "https://openai.com/index/vulnerability-response-with-ai",
+    "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "ai": false,
+    "added": "2026-12-09T22:36:36+00:00",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&amp;h=900&amp;fit=fill"
+  },
+  {
     "title": "Skill Path: Manage Disk Space on a Docker Host",
     "source": "iximiuz Labs \u2014 All new posts",
     "link": "https://labs.iximiuz.com/skill-paths/manage-docker-host-disk-space-9ef1b1fd",
@@ -493,50 +538,5 @@
     "ai": false,
     "added": "2026-11-28T16:17:35+00:00",
     "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M7XNS6Z54W4GPXME90VX9S44.png"
-  },
-  {
-    "title": "September 29 Outage Incident Report: What we learnt",
-    "source": "Spotify Engineering",
-    "link": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt/",
-    "summary": "On September 29, Spotify experienced an outage that disrupted users\u2019 access to the platform. This outage was... The post September 29 Outage Incident Report: What we learnt appeared first on Spotify Engineering .",
-    "ai": false,
-    "added": "2026-11-27T17:33:37+00:00",
-    "image": "https://images.ctfassets.net/p762jor363g1/5Pj1XJpttH7jTwoNtzp0JK/6fe349c743b3f334580c783ee71b7804/tools-orange-c-cream.png"
-  },
-  {
-    "title": "\u23f3 LIMITED TIME OFFER: All in One Interview Prep Black Friday Sale",
-    "source": "ByteByteGo Newsletter",
-    "link": "https://blog.bytebytego.com/p/limited-time-offer-all-in-one-interview-33c",
-    "summary": "Yearly Black Friday sale is now live!",
-    "ai": false,
-    "added": "2026-11-27T17:33:37+00:00",
-    "image": ""
-  },
-  {
-    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-    "source": "Hugging Face - Blog",
-    "link": "https://huggingface.co/blog/video-trainium3",
-    "summary": "(no preview available)",
-    "ai": false,
-    "added": "2026-11-27T17:33:37+00:00",
-    "image": "https://huggingface.co/blog/assets/video-trainium3/thumbnail.jpg"
-  },
-  {
-    "title": "Where scientists draw the line on AI agents",
-    "source": "Hugging Face - Blog",
-    "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-    "summary": "(no preview available)",
-    "ai": false,
-    "added": "2026-11-27T17:33:37+00:00",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/F32BgZC_rj0kg99apJlto.png"
-  },
-  {
-    "title": "How Intentful uses dots to make more time for growth",
-    "source": "OpenAI News",
-    "link": "https://openai.com/business/customer-stories/intentful-dots",
-    "summary": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-    "ai": false,
-    "added": "2026-11-27T17:33:37+00:00",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/2DH2aby1xmlzvADCraI7Xi/bbe8b8956578492f2c3fd7326ecbd9e1/intentful-dots-social-c.png?w=1600&amp;h=900&amp;fit=fill"
   }
 ]
