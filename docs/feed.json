@@ -1,5 +1,50 @@
 [
   {
+    "title": "Update on the May 2026 GitHub security incident",
+    "source": "The GitHub Blog",
+    "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+    "summary": "What happened: An attacker used a stolen OAuth token to exfiltrate ~4,300 internal GitHub repositories and extract workflow secrets.\nWhy: A malicious VS Code extension update automatically installed on an employee's laptop, harvesting their CLI credentials.\nLesson: Secure developer workstation extensions, monitor workflow deletions and bulk downloads, and deploy canary tokens.\nCategory: Incident",
+    "ai": true,
+    "added": "2026-12-11T00:25:30+00:00",
+    "image": "https://blog.github.com/media/blog/update-on-the-may-2026-github-security-incident/header.png"
+  },
+  {
+    "title": "Honoring human rights defenders",
+    "source": "OpenAI News",
+    "link": "https://openai.com/index/honoring-human-rights-defenders",
+    "summary": "What happened: OpenAI highlighted resources, security tools, and safeguards supporting human rights defenders using AI.\nWhy: Defenders face severe resource constraints, sophisticated cyber threats, and targeted digital harassment.\nLesson: Protecting sensitive users demands strong data controls, strict account security, and active threat monitoring.\nCategory: AI & SRE",
+    "ai": true,
+    "added": "2026-12-11T00:25:30+00:00",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/Xdmtv5tdXIocz3bPm5yfj/5edcd08c885e9947fdc6349dfeedd7a9/honoring-human-rights-defenders-social.png?w=1600&amp;h=900&amp;fit=fill"
+  },
+  {
+    "title": "GitHub availability report: November 2026",
+    "source": "The GitHub Blog",
+    "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+    "summary": "What happened: GitHub experienced multiple service degradations impacting Actions, pull requests, and webhooks during cloud migrations.\nWhy: Migration traffic exceeded misconfigured regional rate limits, aggressive retries caused cascading load, and runaway background jobs overloaded storage.\nLesson: Pre-validate infrastructure rate limits prior to traffic shifts, ensure retries back off properly, and enforce background job concurrency controls.\nCategory: Incident",
+    "ai": true,
+    "added": "2026-12-11T00:25:30+00:00",
+    "image": "https://blog.github.com/wp-content/uploads/2025/09/wallpaper-generic-blog-header.png"
+  },
+  {
+    "title": "What we learned from scaling Git to 40 million repos in 3 months",
+    "source": "Cloudflare Blog",
+    "link": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+    "summary": "What happened: Cloudflare reached 40 million Git repositories on Artifacts and announced its general availability.\nWhy: AI coding agents and platforms increasingly spin up isolated, short-lived repositories on demand.\nLesson: Backing individual repos with Durable Objects and embedded SQLite provides isolated compute, ordered writes, and efficient streaming.\nCategory: DevOps",
+    "ai": true,
+    "added": "2026-12-11T00:25:30+00:00",
+    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9G45WW6AWW56079SED65BX9.01M9G45XFPASRBAWM1V9Q9PE3X.png"
+  },
+  {
+    "title": "What we learned from scaling Git to 40 million repos in 3 months",
+    "source": "Cloudflare Blog",
+    "link": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+    "summary": "What happened: Cloudflare scaled Artifacts to over 40 million Git repositories backed by Durable Objects and embedded SQLite.\nWhy: Agentic development and on-demand platforms required spinning up millions of small, isolated, and short-lived repos.\nLesson: End-to-end streaming managed strict memory limits better than using a low-level language, enabling a TypeScript engine rewrite.\nCategory: DevOps",
+    "ai": true,
+    "added": "2026-12-11T00:25:30+00:00",
+    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9G45WW6AWW56079SED65BX9.01M9G45XFPASRBAWM1V9Q9PE3X.png"
+  },
+  {
     "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
     "source": "Cloudflare Blog",
     "link": "https://blog.cloudflare.com/new-security-audit-skill/",
@@ -493,50 +538,5 @@
     "ai": false,
     "added": "2026-11-29T16:24:38+00:00",
     "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M87EHBMCJY691A3ADBXCMG6A.png"
-  },
-  {
-    "title": "Course: Observability 101: Metrics",
-    "source": "iximiuz Labs \u2014 All new posts",
-    "link": "https://labs.iximiuz.com/courses/observability-101",
-    "summary": "Welcome to Observability 101, a hands-on course about turning production behavior into numbers you can query, graph, alert on, and trust. Is This Course for You? Is observability a new concept for you? Have you heard of observability before, but not quite...",
-    "ai": false,
-    "added": "2026-11-28T16:17:35+00:00",
-    "image": "https://labs.iximiuz.com/cdn-cgi/image/width=1200,quality=80,fit=scale-down,format=auto/content/files/courses/observability-101/__static__/cover.png?v=1795805115104"
-  },
-  {
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "source": "OpenAI News",
-    "link": "https://openai.com/business/customer-stories/ifood",
-    "summary": "(no preview available)",
-    "ai": false,
-    "added": "2026-11-28T16:17:35+00:00",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/4Ts7RsLLSU4iEOxQwBkGgg/cbf56c075004a9ae2c41af4d5f7b428b/ifood-customer-story-social.png?w=1600&amp;h=900&amp;fit=fill"
-  },
-  {
-    "title": "Clay helps sales teams win with Codex and ChatGPT",
-    "source": "OpenAI News",
-    "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
-    "summary": "ChatGPT and Codex integrations help Clay\u2019s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-    "ai": false,
-    "added": "2026-11-28T16:17:35+00:00",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/24rUSNlLR8iXQysKA6dq12/38954f25812d30bf772691824f747b84/clay-seo-1920.png?w=1600&amp;h=900&amp;fit=fill"
-  },
-  {
-    "title": "DoorDash Dispatch: Building a Lightning-Fast Delivery System",
-    "source": "ByteByteGo Newsletter",
-    "link": "https://blog.bytebytego.com/p/doordash-dispatch-building-a-lightning",
-    "summary": "In this article, we\u2019ll look at how DoorDash Dispatch built a lightning-fast delivery system.",
-    "ai": false,
-    "added": "2026-11-28T16:17:35+00:00",
-    "image": ""
-  },
-  {
-    "title": "Probing DNS at Cloudflare",
-    "source": "Cloudflare Blog",
-    "link": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
-    "summary": "At Cloudflare we\u2019ve built tools to enable teams to extend our internal testing framework and build test tooling for networking protocols. This is the story of how this was used for DNS.",
-    "ai": false,
-    "added": "2026-11-28T16:17:35+00:00",
-    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M7XNS6Z54W4GPXME90VX9S44.png"
   }
 ]
