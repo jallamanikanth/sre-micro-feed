@@ -1,5 +1,50 @@
 [
   {
+    "title": "Playground: Kibana Guide",
+    "source": "iximiuz Labs \u2014 All new posts",
+    "link": "https://labs.iximiuz.com/playgrounds/kibana-guide-4b932cb4",
+    "summary": "Concept / Topic: Kibana incident investigation playground on iximiuz Labs.\nHow it works: Spins up a Linux VM running Kibana with built-in scenarios, terminal access, and coaching.\nKey Takeaway / Skill learned: Practice investigating realistic production-style incidents directly within Kibana.\nCategory: Learning & Guides",
+    "ai": true,
+    "added": "2026-12-12T23:14:46+00:00",
+    "image": "https://labs.iximiuz.com/og/image/playgrounds/kibana-guide-4b932cb4/ef2bea3a.png"
+  },
+  {
+    "title": "How Do You Turn On Post-Quantum TLS in Consul 2.1? Part 2: A Step-by-Step Guide",
+    "source": "HashiCorp Blog",
+    "link": "https://www.hashicorp.com/blog/how-do-you-turn-on-post-quantum-tls-in-consul-21-part-2-a-step-by-step-guide",
+    "summary": "Concept / Topic: Post-quantum TLS (X25519MLKEM768) in Consul 2.1.\nHow it works: Implement via six steps: inventory, upgrade, mesh TLS, agent TLS, verification, and safe rollback.\nKey Takeaway / Skill learned: Safely enabling and verifying hybrid post-quantum key exchange in Consul.\nCategory: Learning & Guides",
+    "ai": true,
+    "added": "2026-12-12T23:14:46+00:00",
+    "image": ""
+  },
+  {
+    "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+    "source": "Microsoft Azure Blog",
+    "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+    "summary": "What happened: Microsoft announced Azure Storage updates including Blob Turbo tier, Blob over RDMA, and Elastic SAN Next Generation.\nWhy: To support AI, durable agent memory, cloud-native, and mission-critical workloads.\nLesson: Azure Storage is evolving to provide higher scale and GPU-optimized memory for AI applications.\nCategory: Azure & Cloud",
+    "ai": true,
+    "added": "2026-12-12T23:14:46+00:00",
+    "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/AI-value-infrastructure-2.jpg"
+  },
+  {
+    "title": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations",
+    "source": "HashiCorp Blog",
+    "link": "https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat",
+    "summary": "What happened: Terraform Enterprise 2.1 introduced new capabilities.\nWhy: To strengthen infrastructure governance, streamline automation, and simplify enterprise operations.\nLesson: The new version supports simplified operations and enhanced infrastructure governance.\nCategory: DevOps",
+    "ai": true,
+    "added": "2026-12-12T23:14:46+00:00",
+    "image": ""
+  },
+  {
+    "title": "Shell Gym: Kubernetes Gym: Requests, Limits, Quotas and Priority",
+    "source": "iximiuz Labs \u2014 All new posts",
+    "link": "https://labs.iximiuz.com/shell-gyms/kubernetes-resources-eb7408ef",
+    "summary": "Concept / Topic: Kubernetes resource requests, limits, QoS, quotas, and priority.\nHow it works: Complete hands-on terminal exercises on a real Linux VM with automated verification and spaced repetition.\nKey Takeaway / Skill learned: Practical command-line expertise in Kubernetes resource management and scheduling.\nCategory: Learning & Guides",
+    "ai": true,
+    "added": "2026-12-12T23:14:46+00:00",
+    "image": "https://labs.iximiuz.com/og/image/shell-gyms/kubernetes-resources-eb7408ef/9951f522.png"
+  },
+  {
     "title": "Inference in Netflix\u2019s Model Serving: From Classical ML to LLMs",
     "source": "Netflix TechBlog - Medium",
     "link": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
@@ -493,50 +538,5 @@
     "ai": false,
     "added": "2026-12-02T04:46:15+00:00",
     "image": "https://cdn-uploads.huggingface.co/production/uploads/648aad9d4b0743d63f8b4c7f/OFJ9xeeZWJLjyj_G7Gh2e.png"
-  },
-  {
-    "title": "How to verify your GitLab Duo Agent Platform sandbox rules",
-    "source": "GitLab",
-    "link": "https://about.gitlab.com/blog/verify-duo-agent-platform-sandbox-rules/",
-    "summary": "AI agents that run code on your behalf raise an obvious question: What can they reach? An agent that can call any domain or write anywhere on the filesystem can leak source code, tokens, or data, or pull in a malicious package, putting your projects and...",
-    "ai": false,
-    "added": "2026-11-30T20:24:44+00:00",
-    "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/v1796050417/ipax7gav8dmvhvnwirji.svg"
-  },
-  {
-    "title": "SRE Weekly Issue #545",
-    "source": "SRE WEEKLY",
-    "link": "https://sreweekly.com/sre-weekly-issue-545/",
-    "summary": "View on sreweekly.com A message from our sponsor, incident.io: Your agent is only as useful as the tools it can reach, and only as safe as the limits you set. Join incident.io\u2019s engineering team for an Extensions showcase. We\u2019ll build a skill live, watch it...",
-    "ai": false,
-    "added": "2026-11-30T20:24:44+00:00",
-    "image": ""
-  },
-  {
-    "title": "SRE Weekly Issue #545",
-    "source": "SRE WEEKLY",
-    "link": "https://sreweekly.com/sre-weekly-issue-545/",
-    "summary": "View on sreweekly.com A message from our sponsor, incident.io: Your agent is only as useful as the tools it can reach, and only as safe as the limits you set. Join incident.io\u2019s engineering team for an Extensions showcase. We\u2019ll build a skill live, watch it...",
-    "ai": false,
-    "added": "2026-11-30T20:24:44+00:00",
-    "image": ""
-  },
-  {
-    "title": "Airbnb\u2019s Same-Day Bug Fix Pipeline for Prod LLMs",
-    "source": "ByteByteGo Newsletter",
-    "link": "https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline",
-    "summary": "In this article, we\u2019ll look at how the Airbnb engineering team built such a solution.",
-    "ai": false,
-    "added": "2026-11-30T20:24:44+00:00",
-    "image": ""
-  },
-  {
-    "title": "Last Call: Cyber Monday Sale on ByteByteGo Live Courses Ends Soon",
-    "source": "ByteByteGo Newsletter",
-    "link": "https://blog.bytebytego.com/p/last-call-cyber-monday-sale-on-bytebytego",
-    "summary": "Our biggest sale of the year is live!",
-    "ai": false,
-    "added": "2026-11-30T20:24:44+00:00",
-    "image": ""
   }
 ]
