@@ -1,5 +1,50 @@
 [
   {
+    "title": "Inference in Netflix\u2019s Model Serving: From Classical ML to LLMs",
+    "source": "Netflix TechBlog - Medium",
+    "link": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
+    "summary": "Concept / Topic: Netflix ML model serving architecture.\nHow it works: Workflows use standardized contracts to isolate inference, transitioning from in-process JVM/JNI execution to decoupled runtimes for classical ML, deep learning, and LLMs.\nKey Takeaway / Skill learned: In-process inference restricts runtime upgrades and resource scaling, necessitating decoupled inference architectures for heavy models.\nCategory: AI & SRE",
+    "ai": true,
+    "added": "2026-12-12T00:39:58+00:00",
+    "image": ""
+  },
+  {
+    "title": "Inference in Netflix\u2019s Model Serving: From Classical ML to LLMs",
+    "source": "Netflix TechBlog - Medium",
+    "link": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
+    "summary": "Concept / Topic: Scaling ML inference architecture from JVM runtimes.\nHow it works: Standardized contracts abstract feature-to-score, tensor, and LLM inputs, initially utilizing in-process JNI bindings to bridge Java applications with native execution engines.\nKey Takeaway / Skill learned: In-process model execution minimizes latency but creates severe framework maintenance, scaling, and memory contention bottlenecks for heavy workloads.\nCategory: AI & SRE",
+    "ai": true,
+    "added": "2026-12-12T00:39:58+00:00",
+    "image": ""
+  },
+  {
+    "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+    "source": "Cloudflare Blog",
+    "link": "https://blog.cloudflare.com/open-sourcing-infire/",
+    "summary": "What happened: Cloudflare open-sourced Infire, a custom Rust-based inference engine built to maximize GPU throughput.\nWhy: Rising AI GPU costs prompted research into memory-safe control and higher throughput per GPU.\nLesson: Disaggregating compute-bound prefill and memory-bound decode via RDMA optimizes hardware and significantly cuts token latency.\nCategory: AI & SRE",
+    "ai": true,
+    "added": "2026-12-12T00:39:58+00:00",
+    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9EA2KRJAMD7JVSNAS3FBEEX.png"
+  },
+  {
+    "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+    "source": "Cloudflare Blog",
+    "link": "https://blog.cloudflare.com/open-sourcing-infire/",
+    "summary": "What happened: Cloudflare open-sourced Infire, its custom Rust-based high-performance LLM inference engine.\nWhy: To share research on GPU efficiency and collaborate on memory-safe inference implementations.\nLesson: Disaggregating compute-bound prefill and memory-bound decode stages across dedicated GPUs significantly improves throughput and latency.\nCategory: AI & SRE",
+    "ai": true,
+    "added": "2026-12-12T00:39:58+00:00",
+    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9EA2KRJAMD7JVSNAS3FBEEX.png"
+  },
+  {
+    "title": "Additional privacy information for Australian users",
+    "source": "OpenAI News",
+    "link": "https://openai.com/policies/au-privacy-information",
+    "summary": "Learn what personal information OpenAI\u2019s computer programs may use to manage accounts and personalise services for Australian users.",
+    "ai": false,
+    "added": "2026-12-12T00:39:58+00:00",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/2ZvnganSbDqeRLZ86SMUZU/897adb4c64135c37304a5999b96f77aa/au-privacy-information-social.png?w=1600&amp;h=900&amp;fit=fill"
+  },
+  {
     "title": "Update on the May 2026 GitHub security incident",
     "source": "The GitHub Blog",
     "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
@@ -493,50 +538,5 @@
     "ai": false,
     "added": "2026-11-30T20:24:44+00:00",
     "image": ""
-  },
-  {
-    "title": "OpenAI and Cisco introduce Shirudo",
-    "source": "OpenAI News",
-    "link": "https://openai.com/index/introducing-shirudo",
-    "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-    "ai": false,
-    "added": "2026-11-29T16:24:38+00:00",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/5K7gFDr3r8vgjdIcsW6RVY/aba5325ce7902e5d1499b907f8e78f0b/shirudo-partner-logos-landscape-2x.png?w=1600&amp;h=900&amp;fit=fill"
-  },
-  {
-    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-    "source": "Hugging Face - Blog",
-    "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-    "summary": "(no preview available)",
-    "ai": false,
-    "added": "2026-11-29T16:24:38+00:00",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/67289c93ff90038d9a6e5675/tbIvyMSISXCm64WYP3atl.png"
-  },
-  {
-    "title": "Connected intelligence for in-house legal",
-    "source": "OpenAI News",
-    "link": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-    "summary": "Watch OpenAI\u2019s Stacey Wang and Craig Bruney, Mary O\u2019Carroll of LECG, and Cooley\u2019s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-    "ai": false,
-    "added": "2026-11-29T16:24:38+00:00",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/40q0vnGDp1zwWuJrVjXtu6/79ebb13b84e11ce1711a27adfd6ffafe/connected-intelligence-for-in-house-legal-cover.png?w=1600&amp;h=900&amp;fit=fill"
-  },
-  {
-    "title": "Holding the Door for Agents",
-    "source": "The Fly Blog",
-    "link": "https://fly.io/blog/holding-the-door-for-agents/",
-    "summary": "The agents, man. They\u2019re everywhere. At least 55% of deployments to Fly.io are now performed by agents. Bots passed humans in web traffic for the first time this year, mostly driven by the surge in agent use. Just a year ago, Cursor had 2.5x as many...",
-    "ai": false,
-    "added": "2026-11-29T16:24:38+00:00",
-    "image": "https://fly.io/blog/holding-the-door-for-agents/assets/bird-bouncer-checking-invitations-at-a-party-door-fc60.webp"
-  },
-  {
-    "title": "Introducing Search for Agents",
-    "source": "Cloudflare Blog",
-    "link": "https://blog.cloudflare.com/search-for-agents/",
-    "summary": "Flip one toggle to make your site searchable by AI agents \u2014 complete with automatic content indexing, a discoverable search API, and native HTTP QUERY support.",
-    "ai": false,
-    "added": "2026-11-29T16:24:38+00:00",
-    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M87EHBMCJY691A3ADBXCMG6A.png"
   }
 ]
