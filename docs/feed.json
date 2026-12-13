@@ -1,5 +1,50 @@
 [
   {
+    "title": "Free workshop: How to Evaluate an AI Agent (Muse)",
+    "source": "ByteByteGo Newsletter",
+    "link": "https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an",
+    "summary": "Concept / Topic: Writing evaluations for AI agents.\nHow it works: Define explicit success criteria, verify actual agent actions over reported outputs, and prevent graders from being fooled by convincing responses.\nKey Takeaway / Skill learned: How to design robust evaluation frameworks to make AI agents production-ready.\nCategory: AI & SRE",
+    "ai": true,
+    "added": "2026-12-13T22:58:27+00:00",
+    "image": ""
+  },
+  {
+    "title": "HCP Packer adds trusted deployments for stronger image governance",
+    "source": "HashiCorp Blog",
+    "link": "https://www.hashicorp.com/blog/hcp-packer-adds-trusted-deployments-for-stronger-image-governance",
+    "summary": "Concept / Topic: HCP Packer trusted deployments for image governance.\nHow it works: Extends run tasks to warn or block Terraform runs using untracked, hard-coded, or revoked machine images.\nKey Takeaway / Skill learned: Controlling and blocking the use of unauthorized or revoked machine images in Terraform.\nCategory: DevOps",
+    "ai": true,
+    "added": "2026-12-13T22:58:27+00:00",
+    "image": ""
+  },
+  {
+    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+    "source": "The GitHub Blog",
+    "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "summary": "What happened: GitHub launched Copilot Fusion, ranking first on the Coding Agent Index at lower cost per task.\nWhy: It dynamically routes each turn across models, workflows, and reasoning efforts while optimizing for prompt cache retention.\nLesson: Multi-model workflows excel on complex, verifiable tasks when prompt cache stability and health-aware fallbacks are maintained.\nCategory: AI & SRE",
+    "ai": true,
+    "added": "2026-12-13T22:58:27+00:00",
+    "image": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png"
+  },
+  {
+    "title": "EP236: 9 Popular MCP Servers Every Engineer Should Know",
+    "source": "ByteByteGo Newsletter",
+    "link": "https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every",
+    "summary": "Concept / Topic: System engineering essentials spanning MCP servers, deployment strategies, distributed patterns, and Git reverts.\nHow it works: MCP extends agent capabilities with external tools, deployment strategies mitigate rollout risks, distributed patterns build resiliency, and revert undoes commits safely.\nKey Takeaway / Skill learned: Master core architectural patterns, deployment workflows, and agent integrations to run reliable systems.\nCategory: Learning & Guides",
+    "ai": true,
+    "added": "2026-12-13T22:58:27+00:00",
+    "image": ""
+  },
+  {
+    "title": "10 years: From a landmark paper to one million AI eye screenings",
+    "source": "The latest research from Google",
+    "link": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+    "summary": "What happened: Google-researched AI reached over one million diabetic retinopathy screenings across India, Thailand, and Australia.\nWhy: Deep learning models were licensed and adapted by local healthcare partners to fit clinical workflows.\nLesson: Real-world AI success depends on local partnerships, workflow trust, and end-to-end patient care continuity.\nCategory: AI & SRE",
+    "ai": true,
+    "added": "2026-12-13T22:58:27+00:00",
+    "image": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg"
+  },
+  {
     "title": "Playground: Kibana Guide",
     "source": "iximiuz Labs \u2014 All new posts",
     "link": "https://labs.iximiuz.com/playgrounds/kibana-guide-4b932cb4",
@@ -493,50 +538,5 @@
     "ai": false,
     "added": "2026-12-03T09:14:51+00:00",
     "image": "https://labs.iximiuz.com/og/image/shell-gyms/helm-releases-3fecb4c6/e2200e53.png"
-  },
-  {
-    "title": "How to choose the next safe step in application modernization",
-    "source": "The GitHub Blog",
-    "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
-    "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog .",
-    "ai": false,
-    "added": "2026-12-02T04:46:15+00:00",
-    "image": "https://blog.github.com/wp-content/uploads/2026/11/38b3dc4817bfb01261d608e093dda2cdf3392f0886a14b95208bc6f1cd49e58d-1920x1080-1.png"
-  },
-  {
-    "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
-    "source": "Kubernetes Blog",
-    "link": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
-    "summary": "I work on latency-sensitive AI inference services, where understanding why requests slow down matters. CPU utilization is one of the first things I check when investigating performance issues. But it doesn't tell me whether workloads are waiting for CPU time....",
-    "ai": false,
-    "added": "2026-12-02T04:46:15+00:00",
-    "image": ""
-  },
-  {
-    "title": "How Pinterest Built LLM-Powered Search in 20 Languages With Minimal Training",
-    "source": "ByteByteGo Newsletter",
-    "link": "https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search",
-    "summary": "In this article, we\u2019ll try to understand the design behind this approach.",
-    "ai": false,
-    "added": "2026-12-02T04:46:15+00:00",
-    "image": ""
-  },
-  {
-    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-    "source": "The GitHub Blog",
-    "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-    "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
-    "ai": false,
-    "added": "2026-12-02T04:46:15+00:00",
-    "image": "https://blog.github.com/wp-content/uploads/2026/11/85f849f54f3addc4e52244098b988f47a71aa707256a113882161675f9f1f1fe-1920x1080-1.png"
-  },
-  {
-    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-    "source": "Hugging Face - Blog",
-    "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-    "summary": "(no preview available)",
-    "ai": false,
-    "added": "2026-12-02T04:46:15+00:00",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/648aad9d4b0743d63f8b4c7f/OFJ9xeeZWJLjyj_G7Gh2e.png"
   }
 ]
