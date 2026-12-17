@@ -1,5 +1,50 @@
 [
   {
+    "title": "Sovereignty you can verify: How Microsoft and Intel\u00ae build trust into every layer",
+    "source": "Microsoft Azure Blog",
+    "link": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
+    "summary": "AI has expanded digital sovereignty beyond where data lives. Learn how Microsoft Sovereign Cloud and Intel help organizations apply the right control to every workload and verify that control is working, from silicon to cloud. The post Sovereignty you can...",
+    "ai": false,
+    "added": "2026-12-17T14:30:31+00:00",
+    "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Blog-Banner-Image_1920x1080_2-Official-Microsoft-x-Intel-Blog-Banner.png"
+  },
+  {
+    "title": "Course: Kubernetes 101",
+    "source": "iximiuz Labs \u2014 All new posts",
+    "link": "https://labs.iximiuz.com/courses/kubernetes-101-975b3f87",
+    "summary": "This course is the hands-on half of Kubernetes 101 , a book that builds a whole shop on Kubernetes, piece by piece. It is 44 lessons spread across 15 modules , and seven of them lead to a challenge. The last one closes the course: the final challenge. Each...",
+    "ai": false,
+    "added": "2026-12-17T14:30:31+00:00",
+    "image": "https://labs.iximiuz.com/cdn-cgi/image/width=1200,quality=80,fit=scale-down,format=auto/content/files/courses/kubernetes-101-975b3f87/__static__/cover.jpg?v=1797495319522"
+  },
+  {
+    "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+    "source": "The Berkeley Artificial Intelligence Research Blog",
+    "link": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
+    "summary": "Epoch 0 Epoch 50 Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL post-training method for diffusion image generators. We made a few observations about the structure...",
+    "ai": false,
+    "added": "2026-12-17T14:30:31+00:00",
+    "image": "https://bair.berkeley.edu/static/blog/fdfo/card.jpg"
+  },
+  {
+    "title": "Isolating, observing and controlling AI agents",
+    "source": "Netflix TechBlog - Medium",
+    "link": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
+    "summary": "How Netflix sandboxed agents without slowing developers down Alex Burnos , Ian Haken , Josh Leder , Justice Cassel , Scott Behrens At Netflix we embrace AI agents for tasks ranging from internal productivity to member-facing workflows. Our infrastructure...",
+    "ai": false,
+    "added": "2026-12-17T14:30:31+00:00",
+    "image": ""
+  },
+  {
+    "title": "Isolating, observing and controlling AI agents",
+    "source": "Netflix TechBlog - Medium",
+    "link": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
+    "summary": "How Netflix sandboxed agents without slowing developers down Alex Burnos , Ian Haken , Josh Leder , Justice Cassel , Scott Behrens At Netflix we embrace AI agents for tasks ranging from internal productivity to member-facing workflows. Our infrastructure...",
+    "ai": false,
+    "added": "2026-12-17T14:30:31+00:00",
+    "image": ""
+  },
+  {
     "title": "How to use evals to make GitHub Copilot more effective",
     "source": "The GitHub Blog",
     "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
@@ -493,50 +538,5 @@
     "ai": false,
     "added": "2026-12-06T16:29:18+00:00",
     "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&amp;h=900&amp;fit=fill"
-  },
-  {
-    "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
-    "source": "The Berkeley Artificial Intelligence Research Blog",
-    "link": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
-    "summary": "Many essential robotic manipulation tasks \u2013 ranging from food preparation to surgery and craftsmanship \u2013 remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operations (e.g. pick-and-place) where success...",
-    "ai": false,
-    "added": "2026-12-05T16:28:29+00:00",
-    "image": "https://bair.berkeley.edu/static/blog/peel/card.jpg"
-  },
-  {
-    "title": "BAIR at NeurIPS 2026",
-    "source": "The Berkeley Artificial Intelligence Research Blog",
-    "link": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
-    "summary": "--> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6\u201312, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9\u201313. BAIR faculty, postdocs and students will be presenting research at...",
-    "ai": false,
-    "added": "2026-12-05T16:28:29+00:00",
-    "image": "https://bair.berkeley.edu/static/blog/bair-at-neurips-2026/cover.jpg"
-  },
-  {
-    "title": "GitLab named a Leader in the 2026 Gartner Magic Quadrant for Application Security Testing",
-    "source": "GitLab",
-    "link": "https://about.gitlab.com/blog/gitlab-gartner-mq-ast-2026/",
-    "summary": "For the first time, Gartner has named GitLab a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Application Security Testing . GitLab was evaluated for Ability to Execute and Completeness of Vision . Download the report. This recognition follows GitLab's...",
-    "ai": false,
-    "added": "2026-12-05T16:28:29+00:00",
-    "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/v1796391731/xumpytdd944nbrdqmjlu.jpg"
-  },
-  {
-    "title": "Sierra completes 3 months of work in 2 days with Codex",
-    "source": "OpenAI News",
-    "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-    "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-    "ai": false,
-    "added": "2026-12-05T16:28:29+00:00",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&amp;h=900&amp;fit=fill"
-  },
-  {
-    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-    "source": "Hugging Face - Blog",
-    "link": "https://huggingface.co/blog/qwen4",
-    "summary": "(no preview available)",
-    "ai": false,
-    "added": "2026-12-05T16:28:29+00:00",
-    "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png"
   }
 ]
