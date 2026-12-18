@@ -1,5 +1,50 @@
 [
   {
+    "title": "What our EAB heard about scaling agents without losing trust",
+    "source": "GitLab",
+    "link": "https://about.gitlab.com/blog/executive-advisory-board-scaling-agents-trust/",
+    "summary": "Your teams and their agents are producing more code than ever, and every change still has to be cloned, built, tested, and merged on the platform underneath. That load keeps climbing. Over the past year, GitLab.com customers created 40% more CI/CD pipelines...",
+    "ai": false,
+    "added": "2026-12-18T19:54:03+00:00",
+    "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/f_auto,q_auto/Blog/Hero%20Images/fb8e18b4eab37ba9809566df2665e58c"
+  },
+  {
+    "title": "Adding custom CodeQL queries to Code Scanning",
+    "source": "The GitHub Blog",
+    "link": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+    "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
+    "ai": false,
+    "added": "2026-12-18T19:54:03+00:00",
+    "image": "https://blog.github.com/media/blog/adding-custom-codeql-queries-to-code-scanning/header.png"
+  },
+  {
+    "title": "Observing BGP during an RPKI outage",
+    "source": "Cloudflare Blog",
+    "link": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+    "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+    "ai": false,
+    "added": "2026-12-18T19:54:03+00:00",
+    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MA504YM7XAEJE7CPTZARF1QZ.png"
+  },
+  {
+    "title": "Observing BGP during an RPKI outage",
+    "source": "Cloudflare Blog",
+    "link": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+    "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+    "ai": false,
+    "added": "2026-12-18T19:54:03+00:00",
+    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MA504YM7XAEJE7CPTZARF1QZ.png"
+  },
+  {
+    "title": "The NSPM-19 clock is running on your agency's code",
+    "source": "GitLab",
+    "link": "https://about.gitlab.com/blog/nspm-19-clock-running-agency-code/",
+    "summary": "On December 11, 2026, the White House signed National Security Presidential Memorandum 19 (NSPM-19). It gives federal civilian agencies 15 days to name an Action Officer, 30 days to inventory every internet-facing system they run, and 90 days to assess and...",
+    "ai": false,
+    "added": "2026-12-18T19:54:03+00:00",
+    "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/f_auto,q_auto/Blog/Hero%20Images/ead8c6aecb60321589c95b570ca87c11"
+  },
+  {
     "title": "Go beyond the diff to catch breaking changes before they merge",
     "source": "GitLab",
     "link": "https://about.gitlab.com/blog/code-review-lite-and-standard/",
@@ -493,50 +538,5 @@
     "ai": false,
     "added": "2026-12-09T22:36:36+00:00",
     "image": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&amp;h=900&amp;fit=fill"
-  },
-  {
-    "title": "Skill Path: Manage Disk Space on a Docker Host",
-    "source": "iximiuz Labs \u2014 All new posts",
-    "link": "https://labs.iximiuz.com/skill-paths/manage-docker-host-disk-space-9ef1b1fd",
-    "summary": "This skill path follows one incident step by step. A small online shop runs as Docker containers on a single server, and in the middle of a big sale, the server runs out of disk space. You'll start with the Linux basics behind the incident and learn why...",
-    "ai": false,
-    "added": "2026-12-08T19:38:43+00:00",
-    "image": "https://labs.iximiuz.com/og/image/skill-paths/manage-docker-host-disk-space-9ef1b1fd/c2800ce4.png"
-  },
-  {
-    "title": "How Meltwater boosted Elasticsearch performance with AWS Graviton4",
-    "source": "AWS Architecture Blog",
-    "link": "https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/",
-    "summary": "Meltwater migrated the warm tier of its 300+ node Elasticsearch cluster from Intel I3en to AWS Graviton4-based Amazon EC2 I8ge instances, achieving more than 2x performance with fewer nodes, lower cost, and zero code changes. Learn the migration approach,...",
-    "ai": false,
-    "added": "2026-12-08T19:38:43+00:00",
-    "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/12/01/ARCHBLOG-1752-featured-image.png"
-  },
-  {
-    "title": "How Can a Small LLM Outsmart a Bigger Model",
-    "source": "ByteByteGo Newsletter",
-    "link": "https://blog.bytebytego.com/p/how-can-a-small-llm-outsmart-a-bigger",
-    "summary": "How can a smaller model do so? How can we help a model use its limited capacity in an effective manner? This is what we\u2019re going to understand in this article.",
-    "ai": false,
-    "added": "2026-12-08T19:38:43+00:00",
-    "image": ""
-  },
-  {
-    "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
-    "source": "Netflix TechBlog - Medium",
-    "link": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
-    "summary": "By Colin Gray , Qianwei Shen , Yan Yang Opening Scene The Netflix ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity...",
-    "ai": false,
-    "added": "2026-12-08T19:38:43+00:00",
-    "image": ""
-  },
-  {
-    "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
-    "source": "Netflix TechBlog - Medium",
-    "link": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
-    "summary": "By Colin Gray , Qianwei Shen , Yan Yang Opening Scene The Netflix ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know that Netflix provides a unique opportunity...",
-    "ai": false,
-    "added": "2026-12-08T19:38:43+00:00",
-    "image": ""
   }
 ]
