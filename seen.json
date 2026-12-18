@@ -548,5 +548,10 @@
   "https://huggingface.co/blog/smolswarm",
   "https://huggingface.co/blog/allenai/molmo3-vllm",
   "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-  "https://fly.io/blog/sprites-2/"
+  "https://fly.io/blog/sprites-2/",
+  "https://about.gitlab.com/blog/code-review-lite-and-standard/",
+  "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+  "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+  "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
+  "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/"
 ]
