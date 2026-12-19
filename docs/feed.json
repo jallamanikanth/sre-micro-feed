@@ -1,5 +1,50 @@
 [
   {
+    "title": "Generative Recommendation at Netflix with Semantic IDs",
+    "source": "Netflix TechBlog - Medium",
+    "link": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+    "summary": "By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and Ashish Rastogi A newly released show arrives with a...",
+    "ai": false,
+    "added": "2026-12-19T13:25:32+00:00",
+    "image": ""
+  },
+  {
+    "title": "Generative Recommendation at Netflix with Semantic IDs",
+    "source": "Netflix TechBlog - Medium",
+    "link": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+    "summary": "By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and Ashish Rastogi A newly released show arrives with a...",
+    "ai": false,
+    "added": "2026-12-19T13:25:32+00:00",
+    "image": ""
+  },
+  {
+    "title": "How we built Intelligent UI in ChatGPT",
+    "source": "OpenAI News",
+    "link": "https://openai.com/index/how-we-built-intelligent-ui",
+    "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "ai": false,
+    "added": "2026-12-19T13:25:32+00:00",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&amp;h=900&amp;fit=fill"
+  },
+  {
+    "title": "GitLab.com now supports post-quantum SSH keys",
+    "source": "GitLab",
+    "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+    "summary": "GitLab.com now supports post-quantum SSH keys. With OpenSSH 10.6 or later, every part of the SSH connection you use to push and pull code can now resist attacks from future quantum computers. This article explains what changed, why it matters, and how to add...",
+    "ai": false,
+    "added": "2026-12-19T13:25:32+00:00",
+    "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/v1797628723/n3zdgzfbw4lxqskgkewj.png"
+  },
+  {
+    "title": "Strengthening security through modernization",
+    "source": "Microsoft Azure Blog",
+    "link": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
+    "summary": "Microsoft is accelerating transition to post-quantum cryptography (PQC) across our products and services and working with the industry on standards that protect us all. The post Strengthening security through modernization appeared first on Microsoft Azure...",
+    "ai": false,
+    "added": "2026-12-19T13:25:32+00:00",
+    "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/FY26AE-Azure-Composite-Sky15-001-H.jpg"
+  },
+  {
     "title": "What our EAB heard about scaling agents without losing trust",
     "source": "GitLab",
     "link": "https://about.gitlab.com/blog/executive-advisory-board-scaling-agents-trust/",
@@ -493,50 +538,5 @@
     "ai": true,
     "added": "2026-12-11T00:25:30+00:00",
     "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9G45WW6AWW56079SED65BX9.01M9G45XFPASRBAWM1V9Q9PE3X.png"
-  },
-  {
-    "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
-    "source": "Cloudflare Blog",
-    "link": "https://blog.cloudflare.com/new-security-audit-skill/",
-    "summary": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we\u2019ve learned finding bugs at scale.",
-    "ai": false,
-    "added": "2026-12-09T22:36:36+00:00",
-    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E1GFQXRZM7QRQGZKB03H1B.png"
-  },
-  {
-    "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
-    "source": "Cloudflare Blog",
-    "link": "https://blog.cloudflare.com/new-security-audit-skill/",
-    "summary": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we\u2019ve learned finding bugs at scale.",
-    "ai": false,
-    "added": "2026-12-09T22:36:36+00:00",
-    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E1GFQXRZM7QRQGZKB03H1B.png"
-  },
-  {
-    "title": "Creative coding from algoraves to quantum computing",
-    "source": "The GitHub Blog",
-    "link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-    "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
-    "ai": false,
-    "added": "2026-12-09T22:36:36+00:00",
-    "image": "https://blog.github.com/wp-content/uploads/2025/07/LinkedIn-Light-Mode-16x9-1.png"
-  },
-  {
-    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-    "source": "OpenAI News",
-    "link": "https://openai.com/index/violence-interventions-in-chatgpt",
-    "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-    "ai": false,
-    "added": "2026-12-09T22:36:36+00:00",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&amp;h=900&amp;fit=fill"
-  },
-  {
-    "title": "Scaling a coordinated response to critical vulnerabilities",
-    "source": "OpenAI News",
-    "link": "https://openai.com/index/vulnerability-response-with-ai",
-    "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-    "ai": false,
-    "added": "2026-12-09T22:36:36+00:00",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&amp;h=900&amp;fit=fill"
   }
 ]
