@@ -573,5 +573,10 @@
   "https://labs.iximiuz.com/skill-paths/harden-container-images",
   "https://labs.iximiuz.com/challenges/docker-migrate-nodejs-image-to-chainguard",
   "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
-  "https://openai.com/index/human-oversight-of-ai-research"
+  "https://openai.com/index/human-oversight-of-ai-research",
+  "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+  "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+  "https://openai.com/business/customer-stories/qodo",
+  "https://huggingface.co/blog/qwen4-harness-adapters",
+  "https://labs.iximiuz.com/challenges/docker-migrate-nodejs-image-to-dhi"
 ]

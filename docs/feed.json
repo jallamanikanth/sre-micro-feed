@@ -1,5 +1,50 @@
 [
   {
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "source": "Hugging Face - Blog",
+    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "summary": "Concept / Topic: Arabic Automatic Speech Recognition with NVIDIA Nemotron 3.5 Transcribe.\nHow it works: Uses a 34B parameter speech recognition model where prompt language influences transcription.\nKey Takeaway / Skill learned: Prompt language matters when utilizing Nemotron 3.5 for Arabic transcription.\nCategory: AI & SRE",
+    "ai": true,
+    "added": "2026-12-20T19:25:57+00:00",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg"
+  },
+  {
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "source": "OpenAI News",
+    "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+    "ai": false,
+    "added": "2026-12-20T19:25:57+00:00",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&amp;h=900&amp;fit=fill"
+  },
+  {
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "source": "OpenAI News",
+    "link": "https://openai.com/business/customer-stories/qodo",
+    "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+    "ai": false,
+    "added": "2026-12-20T19:25:57+00:00",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&amp;h=900&amp;fit=fill"
+  },
+  {
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "source": "Hugging Face - Blog",
+    "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "summary": "(no preview available)",
+    "ai": false,
+    "added": "2026-12-20T19:25:57+00:00",
+    "image": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png"
+  },
+  {
+    "title": "Challenge: Migrate a Node.js Container Image to Docker Hardened Images",
+    "source": "iximiuz Labs \u2014 All new posts",
+    "link": "https://labs.iximiuz.com/challenges/docker-migrate-nodejs-image-to-dhi",
+    "summary": "The ~/app directory holds a small Node.js service and the Dockerfile it has been shipped with so far. The app:v1.0.0 image is already built from it. The image works, but it is far from being hardened, and some old Dockerfile habits may get in the way of the...",
+    "ai": false,
+    "added": "2026-12-20T19:25:57+00:00",
+    "image": "https://labs.iximiuz.com/og/image/challenges/docker-migrate-nodejs-image-to-dhi/6b24a9e6.png"
+  },
+  {
     "title": "Mathematical proof discovery with Gemini",
     "source": "The latest research from Google",
     "link": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
@@ -493,50 +538,5 @@
     "ai": true,
     "added": "2026-12-13T22:58:27+00:00",
     "image": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg"
-  },
-  {
-    "title": "Playground: Kibana Guide",
-    "source": "iximiuz Labs \u2014 All new posts",
-    "link": "https://labs.iximiuz.com/playgrounds/kibana-guide-4b932cb4",
-    "summary": "Concept / Topic: Kibana incident investigation playground on iximiuz Labs.\nHow it works: Spins up a Linux VM running Kibana with built-in scenarios, terminal access, and coaching.\nKey Takeaway / Skill learned: Practice investigating realistic production-style incidents directly within Kibana.\nCategory: Learning & Guides",
-    "ai": true,
-    "added": "2026-12-12T23:14:46+00:00",
-    "image": "https://labs.iximiuz.com/og/image/playgrounds/kibana-guide-4b932cb4/ef2bea3a.png"
-  },
-  {
-    "title": "How Do You Turn On Post-Quantum TLS in Consul 2.1? Part 2: A Step-by-Step Guide",
-    "source": "HashiCorp Blog",
-    "link": "https://www.hashicorp.com/blog/how-do-you-turn-on-post-quantum-tls-in-consul-21-part-2-a-step-by-step-guide",
-    "summary": "Concept / Topic: Post-quantum TLS (X25519MLKEM768) in Consul 2.1.\nHow it works: Implement via six steps: inventory, upgrade, mesh TLS, agent TLS, verification, and safe rollback.\nKey Takeaway / Skill learned: Safely enabling and verifying hybrid post-quantum key exchange in Consul.\nCategory: Learning & Guides",
-    "ai": true,
-    "added": "2026-12-12T23:14:46+00:00",
-    "image": ""
-  },
-  {
-    "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
-    "source": "Microsoft Azure Blog",
-    "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
-    "summary": "What happened: Microsoft announced Azure Storage updates including Blob Turbo tier, Blob over RDMA, and Elastic SAN Next Generation.\nWhy: To support AI, durable agent memory, cloud-native, and mission-critical workloads.\nLesson: Azure Storage is evolving to provide higher scale and GPU-optimized memory for AI applications.\nCategory: Azure & Cloud",
-    "ai": true,
-    "added": "2026-12-12T23:14:46+00:00",
-    "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/AI-value-infrastructure-2.jpg"
-  },
-  {
-    "title": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations",
-    "source": "HashiCorp Blog",
-    "link": "https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat",
-    "summary": "What happened: Terraform Enterprise 2.1 introduced new capabilities.\nWhy: To strengthen infrastructure governance, streamline automation, and simplify enterprise operations.\nLesson: The new version supports simplified operations and enhanced infrastructure governance.\nCategory: DevOps",
-    "ai": true,
-    "added": "2026-12-12T23:14:46+00:00",
-    "image": ""
-  },
-  {
-    "title": "Shell Gym: Kubernetes Gym: Requests, Limits, Quotas and Priority",
-    "source": "iximiuz Labs \u2014 All new posts",
-    "link": "https://labs.iximiuz.com/shell-gyms/kubernetes-resources-eb7408ef",
-    "summary": "Concept / Topic: Kubernetes resource requests, limits, QoS, quotas, and priority.\nHow it works: Complete hands-on terminal exercises on a real Linux VM with automated verification and spaced repetition.\nKey Takeaway / Skill learned: Practical command-line expertise in Kubernetes resource management and scheduling.\nCategory: Learning & Guides",
-    "ai": true,
-    "added": "2026-12-12T23:14:46+00:00",
-    "image": "https://labs.iximiuz.com/og/image/shell-gyms/kubernetes-resources-eb7408ef/9951f522.png"
   }
 ]
