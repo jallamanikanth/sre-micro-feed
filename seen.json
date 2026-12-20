@@ -568,5 +568,10 @@
   "https://labs.iximiuz.com/challenges/find-busiest-pod-hungriest-container-missing-pod-cdff4da3",
   "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
   "https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families",
-  "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/"
+  "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+  "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+  "https://labs.iximiuz.com/skill-paths/harden-container-images",
+  "https://labs.iximiuz.com/challenges/docker-migrate-nodejs-image-to-chainguard",
+  "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+  "https://openai.com/index/human-oversight-of-ai-research"
 ]

@@ -1,5 +1,50 @@
 [
   {
+    "title": "Mathematical proof discovery with Gemini",
+    "source": "The latest research from Google",
+    "link": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+    "summary": "Algorithms & Theory",
+    "ai": false,
+    "added": "2026-12-20T13:36:00+00:00",
+    "image": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg"
+  },
+  {
+    "title": "Skill Path: Harden Container Images",
+    "source": "iximiuz Labs \u2014 All new posts",
+    "link": "https://labs.iximiuz.com/skill-paths/harden-container-images",
+    "summary": "Concept / Topic: Hardening container images with minimal base images.\nHow it works: Migrates services to Google distroless, Docker Hardened Images, or Chainguard using multi-stage builds.\nKey Takeaway / Skill learned: Safely package system dependencies and interpret vulnerability scans accurately.\nCategory: Learning & Guides",
+    "ai": true,
+    "added": "2026-12-20T13:36:00+00:00",
+    "image": "https://labs.iximiuz.com/og/image/skill-paths/harden-container-images/66711ac4.png"
+  },
+  {
+    "title": "Challenge: Migrate a Node.js Container Image to Chainguard Images",
+    "source": "iximiuz Labs \u2014 All new posts",
+    "link": "https://labs.iximiuz.com/challenges/docker-migrate-nodejs-image-to-chainguard",
+    "summary": "Concept / Topic: Hardening Node.js containers using Chainguard minimal images.\nHow it works: Multi-stage Docker builds isolate build tools to install system packages and production dependencies into a package-manager-free, non-root runtime.\nKey Takeaway / Skill learned: Drastically reduce image vulnerabilities and adapt health checks and dependencies for distroless-style containers.\nCategory: Learning & Guides",
+    "ai": true,
+    "added": "2026-12-20T13:36:00+00:00",
+    "image": "https://labs.iximiuz.com/og/image/challenges/docker-migrate-nodejs-image-to-chainguard/00f1ba77.png"
+  },
+  {
+    "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+    "source": "The latest research from Google",
+    "link": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+    "summary": "What happened: Google Research introduced Model Specializer, an autonomous agent helping domain experts adapt LLMs to their data.\nWhy: Customizing models traditionally requires scarce ML engineering bandwidth and risks critical data leakage errors.\nLesson: Automated data validation and routing between prompt optimization and fine-tuning can reliably streamline model adaptation.\nCategory: AI & SRE",
+    "ai": true,
+    "added": "2026-12-20T13:36:00+00:00",
+    "image": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg"
+  },
+  {
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "source": "OpenAI News",
+    "link": "https://openai.com/index/human-oversight-of-ai-research",
+    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "ai": false,
+    "added": "2026-12-20T13:36:00+00:00",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&amp;h=900&amp;fit=fill"
+  },
+  {
     "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
     "source": "Kubernetes Blog",
     "link": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
@@ -493,50 +538,5 @@
     "ai": true,
     "added": "2026-12-12T23:14:46+00:00",
     "image": "https://labs.iximiuz.com/og/image/shell-gyms/kubernetes-resources-eb7408ef/9951f522.png"
-  },
-  {
-    "title": "Inference in Netflix\u2019s Model Serving: From Classical ML to LLMs",
-    "source": "Netflix TechBlog - Medium",
-    "link": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
-    "summary": "Concept / Topic: Netflix ML model serving architecture.\nHow it works: Workflows use standardized contracts to isolate inference, transitioning from in-process JVM/JNI execution to decoupled runtimes for classical ML, deep learning, and LLMs.\nKey Takeaway / Skill learned: In-process inference restricts runtime upgrades and resource scaling, necessitating decoupled inference architectures for heavy models.\nCategory: AI & SRE",
-    "ai": true,
-    "added": "2026-12-12T00:39:58+00:00",
-    "image": ""
-  },
-  {
-    "title": "Inference in Netflix\u2019s Model Serving: From Classical ML to LLMs",
-    "source": "Netflix TechBlog - Medium",
-    "link": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
-    "summary": "Concept / Topic: Scaling ML inference architecture from JVM runtimes.\nHow it works: Standardized contracts abstract feature-to-score, tensor, and LLM inputs, initially utilizing in-process JNI bindings to bridge Java applications with native execution engines.\nKey Takeaway / Skill learned: In-process model execution minimizes latency but creates severe framework maintenance, scaling, and memory contention bottlenecks for heavy workloads.\nCategory: AI & SRE",
-    "ai": true,
-    "added": "2026-12-12T00:39:58+00:00",
-    "image": ""
-  },
-  {
-    "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
-    "source": "Cloudflare Blog",
-    "link": "https://blog.cloudflare.com/open-sourcing-infire/",
-    "summary": "What happened: Cloudflare open-sourced Infire, a custom Rust-based inference engine built to maximize GPU throughput.\nWhy: Rising AI GPU costs prompted research into memory-safe control and higher throughput per GPU.\nLesson: Disaggregating compute-bound prefill and memory-bound decode via RDMA optimizes hardware and significantly cuts token latency.\nCategory: AI & SRE",
-    "ai": true,
-    "added": "2026-12-12T00:39:58+00:00",
-    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9EA2KRJAMD7JVSNAS3FBEEX.png"
-  },
-  {
-    "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
-    "source": "Cloudflare Blog",
-    "link": "https://blog.cloudflare.com/open-sourcing-infire/",
-    "summary": "What happened: Cloudflare open-sourced Infire, its custom Rust-based high-performance LLM inference engine.\nWhy: To share research on GPU efficiency and collaborate on memory-safe inference implementations.\nLesson: Disaggregating compute-bound prefill and memory-bound decode stages across dedicated GPUs significantly improves throughput and latency.\nCategory: AI & SRE",
-    "ai": true,
-    "added": "2026-12-12T00:39:58+00:00",
-    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9EA2KRJAMD7JVSNAS3FBEEX.png"
-  },
-  {
-    "title": "Additional privacy information for Australian users",
-    "source": "OpenAI News",
-    "link": "https://openai.com/policies/au-privacy-information",
-    "summary": "Learn what personal information OpenAI\u2019s computer programs may use to manage accounts and personalise services for Australian users.",
-    "ai": false,
-    "added": "2026-12-12T00:39:58+00:00",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/2ZvnganSbDqeRLZ86SMUZU/897adb4c64135c37304a5999b96f77aa/au-privacy-information-social.png?w=1600&amp;h=900&amp;fit=fill"
   }
 ]
