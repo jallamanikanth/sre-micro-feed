@@ -1,5 +1,50 @@
 [
   {
+    "title": "SRE Weekly Issue #548",
+    "source": "SRE WEEKLY",
+    "link": "https://sreweekly.com/sre-weekly-issue-548/",
+    "summary": "View on sreweekly.com A message from our sponsor, Honeycomb: More telemetry doesn\u2019t automatically mean better reliability. Learn how to build observability practices that help SREs find meaningful signals, improve instrumentation, and make smarter SLO...",
+    "ai": false,
+    "added": "2026-12-21T17:00:24+00:00",
+    "image": ""
+  },
+  {
+    "title": "SRE Weekly Issue #548",
+    "source": "SRE WEEKLY",
+    "link": "https://sreweekly.com/sre-weekly-issue-548/",
+    "summary": "View on sreweekly.com A message from our sponsor, Honeycomb: More telemetry doesn\u2019t automatically mean better reliability. Learn how to build observability practices that help SREs find meaningful signals, improve instrumentation, and make smarter SLO...",
+    "ai": false,
+    "added": "2026-12-21T17:00:24+00:00",
+    "image": ""
+  },
+  {
+    "title": "These are the Copilot skills GitHub employees use every day",
+    "source": "The GitHub Blog",
+    "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+    "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+    "ai": false,
+    "added": "2026-12-21T17:00:24+00:00",
+    "image": "https://blog.github.com/media/blog/these-are-the-copilot-skills-github-employees-use-every-day/header.png"
+  },
+  {
+    "title": "Introducing global rate limiting",
+    "source": "Cloudflare Blog",
+    "link": "https://blog.cloudflare.com/global-rate-limiting/",
+    "summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
+    "ai": false,
+    "added": "2026-12-21T17:00:24+00:00",
+    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MA5RPSS37N76E9EDWWFNHQVF.png"
+  },
+  {
+    "title": "Introducing global rate limiting",
+    "source": "Cloudflare Blog",
+    "link": "https://blog.cloudflare.com/global-rate-limiting/",
+    "summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
+    "ai": false,
+    "added": "2026-12-21T17:00:24+00:00",
+    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MA5RPSS37N76E9EDWWFNHQVF.png"
+  },
+  {
     "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
     "source": "Hugging Face - Blog",
     "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
@@ -493,50 +538,5 @@
     "ai": true,
     "added": "2026-12-15T03:53:37+00:00",
     "image": "https://bair.berkeley.edu/static/blog/bair-at-cdc-2026/cover-full.png"
-  },
-  {
-    "title": "Free workshop: How to Evaluate an AI Agent (Muse)",
-    "source": "ByteByteGo Newsletter",
-    "link": "https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an",
-    "summary": "Concept / Topic: Writing evaluations for AI agents.\nHow it works: Define explicit success criteria, verify actual agent actions over reported outputs, and prevent graders from being fooled by convincing responses.\nKey Takeaway / Skill learned: How to design robust evaluation frameworks to make AI agents production-ready.\nCategory: AI & SRE",
-    "ai": true,
-    "added": "2026-12-13T22:58:27+00:00",
-    "image": ""
-  },
-  {
-    "title": "HCP Packer adds trusted deployments for stronger image governance",
-    "source": "HashiCorp Blog",
-    "link": "https://www.hashicorp.com/blog/hcp-packer-adds-trusted-deployments-for-stronger-image-governance",
-    "summary": "Concept / Topic: HCP Packer trusted deployments for image governance.\nHow it works: Extends run tasks to warn or block Terraform runs using untracked, hard-coded, or revoked machine images.\nKey Takeaway / Skill learned: Controlling and blocking the use of unauthorized or revoked machine images in Terraform.\nCategory: DevOps",
-    "ai": true,
-    "added": "2026-12-13T22:58:27+00:00",
-    "image": ""
-  },
-  {
-    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-    "source": "The GitHub Blog",
-    "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-    "summary": "What happened: GitHub launched Copilot Fusion, ranking first on the Coding Agent Index at lower cost per task.\nWhy: It dynamically routes each turn across models, workflows, and reasoning efforts while optimizing for prompt cache retention.\nLesson: Multi-model workflows excel on complex, verifiable tasks when prompt cache stability and health-aware fallbacks are maintained.\nCategory: AI & SRE",
-    "ai": true,
-    "added": "2026-12-13T22:58:27+00:00",
-    "image": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png"
-  },
-  {
-    "title": "EP236: 9 Popular MCP Servers Every Engineer Should Know",
-    "source": "ByteByteGo Newsletter",
-    "link": "https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every",
-    "summary": "Concept / Topic: System engineering essentials spanning MCP servers, deployment strategies, distributed patterns, and Git reverts.\nHow it works: MCP extends agent capabilities with external tools, deployment strategies mitigate rollout risks, distributed patterns build resiliency, and revert undoes commits safely.\nKey Takeaway / Skill learned: Master core architectural patterns, deployment workflows, and agent integrations to run reliable systems.\nCategory: Learning & Guides",
-    "ai": true,
-    "added": "2026-12-13T22:58:27+00:00",
-    "image": ""
-  },
-  {
-    "title": "10 years: From a landmark paper to one million AI eye screenings",
-    "source": "The latest research from Google",
-    "link": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
-    "summary": "What happened: Google-researched AI reached over one million diabetic retinopathy screenings across India, Thailand, and Australia.\nWhy: Deep learning models were licensed and adapted by local healthcare partners to fit clinical workflows.\nLesson: Real-world AI success depends on local partnerships, workflow trust, and end-to-end patient care continuity.\nCategory: AI & SRE",
-    "ai": true,
-    "added": "2026-12-13T22:58:27+00:00",
-    "image": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg"
   }
 ]
