@@ -1,5 +1,50 @@
 [
   {
+    "title": "Hardening Neural Networks for Space",
+    "source": "The Berkeley Artificial Intelligence Research Blog",
+    "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+    "summary": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments\u2014places where the hardware itself is hard to protect, like spacecraft, particle...",
+    "ai": false,
+    "added": "2026-12-22T15:09:09+00:00",
+    "image": "https://bair.berkeley.edu/static/blog/hardening-intelligence/card.jpg"
+  },
+  {
+    "title": "Learning Continually from Inference Compute",
+    "source": "The Berkeley Artificial Intelligence Research Blog",
+    "link": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+    "summary": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\)...",
+    "ai": false,
+    "added": "2026-12-22T15:09:09+00:00",
+    "image": "https://bair.berkeley.edu/static/blog/population-serving/card.png"
+  },
+  {
+    "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
+    "source": "Kubernetes Blog",
+    "link": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
+    "summary": "Kubernetes has always been rather strict when it comes to backwards compatibility. You can read about it in the version skew policy or in the deprecation policy . On the one hand, this strong guarantee ensures that our users can always rely on kubectl's...",
+    "ai": false,
+    "added": "2026-12-22T15:09:09+00:00",
+    "image": ""
+  },
+  {
+    "title": "Opening an OpenAI Office in Canada",
+    "source": "OpenAI News",
+    "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "ai": false,
+    "added": "2026-12-22T15:09:09+00:00",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&amp;h=900&amp;fit=fill"
+  },
+  {
+    "title": "Building a Real-Time Ads Entity Graph",
+    "source": "Netflix TechBlog - Medium",
+    "link": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+    "summary": "By: Gerard Taylor , George Pesmazoglou , Alejandro Quesada and Nathaniel Navarro Everything in Netflix Ads today hangs off a chain of ~100M relationships between 245 entity types and ~65M entity instances. An advertiser buys through one or more ad accounts,...",
+    "ai": false,
+    "added": "2026-12-22T15:09:09+00:00",
+    "image": ""
+  },
+  {
     "title": "SRE Weekly Issue #548",
     "source": "SRE WEEKLY",
     "link": "https://sreweekly.com/sre-weekly-issue-548/",
@@ -493,50 +538,5 @@
     "ai": false,
     "added": "2026-12-16T03:01:48+00:00",
     "image": "https://cdn-uploads.huggingface.co/production/uploads/668e37fd9c9aa124a3c867e8/B6XIdSgjxasvDx-HgSSHe.png"
-  },
-  {
-    "title": "SRE Weekly Issue #547",
-    "source": "SRE WEEKLY",
-    "link": "https://sreweekly.com/sre-weekly-issue-547/",
-    "summary": "View on sreweekly.com A message from our sponsor, incident.io: Breach or bad deploy? AI-generated code is blurring reliability and security. Join security and engineering leaders from incident.io on Dec 16th as they discuss this convergeance, along with how...",
-    "ai": false,
-    "added": "2026-12-15T03:53:37+00:00",
-    "image": ""
-  },
-  {
-    "title": "SRE Weekly Issue #547",
-    "source": "SRE WEEKLY",
-    "link": "https://sreweekly.com/sre-weekly-issue-547/",
-    "summary": "View on sreweekly.com A message from our sponsor, incident.io: Breach or bad deploy? AI-generated code is blurring reliability and security. Join security and engineering leaders from incident.io on Dec 16th as they discuss this convergeance, along with how...",
-    "ai": false,
-    "added": "2026-12-15T03:53:37+00:00",
-    "image": ""
-  },
-  {
-    "title": "Roadmap: CKAD: Certified Kubernetes Application Developer",
-    "source": "iximiuz Labs \u2014 All new posts",
-    "link": "https://labs.iximiuz.com/roadmaps/certified-kubernetes-application-developer-6d83f2f6",
-    "summary": "Performance-based 2 hours Kubernetes and Helm docs allowed The Certified Kubernetes Application Developer (CKAD) exam tests whether you can design, build, configure, and troubleshoot applications on a live Kubernetes cluster from the command line. This...",
-    "ai": false,
-    "added": "2026-12-15T03:53:37+00:00",
-    "image": "https://labs.iximiuz.com/cdn-cgi/image/width=1200,quality=80,fit=scale-down,format=auto/content/files/roadmaps/certified-kubernetes-application-developer-6d83f2f6/__static__/cover.png?v=1797255449133"
-  },
-  {
-    "title": "Meet Skydive",
-    "source": "OpenAI News",
-    "link": "https://openai.com/index/meet-skydive",
-    "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-    "ai": false,
-    "added": "2026-12-15T03:53:37+00:00",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&amp;h=900&amp;fit=fill"
-  },
-  {
-    "title": "BAIR at CDC 2026",
-    "source": "The Berkeley Artificial Intelligence Research Blog",
-    "link": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
-    "summary": "What happened: Berkeley researchers announced their schedule of 30 papers for IEEE CDC 2026 in Honolulu.\nWhy: Berkeley-affiliated authors are presenting research and chairing sessions on predictive control, safe learning, and robotics.\nLesson: Emerging control research highlights safe learning, verified data-driven control, and data center-grid interfaces.\nCategory: AI & SRE",
-    "ai": true,
-    "added": "2026-12-15T03:53:37+00:00",
-    "image": "https://bair.berkeley.edu/static/blog/bair-at-cdc-2026/cover-full.png"
   }
 ]
