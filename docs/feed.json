@@ -1,5 +1,50 @@
 [
   {
+    "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+    "source": "Cloudflare Blog",
+    "link": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+    "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+    "ai": false,
+    "added": "2026-12-22T20:55:55+00:00",
+    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFBE3Z6B1SDZQH6HYH0PT2D.png"
+  },
+  {
+    "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+    "source": "Cloudflare Blog",
+    "link": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+    "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+    "ai": false,
+    "added": "2026-12-22T20:55:55+00:00",
+    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFBE3Z6B1SDZQH6HYH0PT2D.png"
+  },
+  {
+    "title": "How To Make A Stronger Model By Stitching Together Multiple Models",
+    "source": "ByteByteGo Newsletter",
+    "link": "https://blog.bytebytego.com/p/how-to-make-a-stronger-model-by-stitching",
+    "summary": "In this article, we\u2019re going to look at this in detail.",
+    "ai": false,
+    "added": "2026-12-22T20:55:55+00:00",
+    "image": ""
+  },
+  {
+    "title": "What if your data analytics agent can learn in between requests?",
+    "source": "The GitHub Blog",
+    "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+    "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+    "ai": false,
+    "added": "2026-12-22T20:55:55+00:00",
+    "image": "https://blog.github.com/media/blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/header.png"
+  },
+  {
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "source": "OpenAI News",
+    "link": "https://openai.com/index/chatgpt-financial-services-updates",
+    "summary": "What happened: OpenAI updated ChatGPT for Financial Services with GPT-6.3 Astra and improved search indexing.\nWhy: To enhance financial reasoning, document search precision, and integration with proprietary market data.\nLesson: Pre-processing documents and tailoring search indexes to domain tasks significantly improves model accuracy and cost-efficiency.\nCategory: AI & SRE",
+    "ai": true,
+    "added": "2026-12-22T20:55:55+00:00",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&amp;h=900&amp;fit=fill"
+  },
+  {
     "title": "Hardening Neural Networks for Space",
     "source": "The Berkeley Artificial Intelligence Research Blog",
     "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
@@ -493,50 +538,5 @@
     "ai": false,
     "added": "2026-12-16T18:09:47+00:00",
     "image": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&amp;h=900&amp;fit=fill"
-  },
-  {
-    "title": "How Netflix Sees Inside GenAI Requests",
-    "source": "Netflix TechBlog - Medium",
-    "link": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
-    "summary": "By Dharamendra Kumar , Luis Pollo and David Leen . Introduction At Netflix, understanding a GenAI interaction requires more than its latency or status code. Engineers need to inspect what an application sent to a model or tool and what came back. Our...",
-    "ai": false,
-    "added": "2026-12-16T03:01:48+00:00",
-    "image": ""
-  },
-  {
-    "title": "How Netflix Sees Inside GenAI Requests",
-    "source": "Netflix TechBlog - Medium",
-    "link": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
-    "summary": "By Dharamendra Kumar , Luis Pollo and David Leen . Introduction At Netflix, understanding a GenAI interaction requires more than its latency or status code. Engineers need to inspect what an application sent to a model or tool and what came back. Our...",
-    "ai": false,
-    "added": "2026-12-16T03:01:48+00:00",
-    "image": ""
-  },
-  {
-    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-    "source": "Hugging Face - Blog",
-    "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-    "summary": "(no preview available)",
-    "ai": false,
-    "added": "2026-12-16T03:01:48+00:00",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/6a3a5406ee74945e9f5fa547/u9vCeCzVpPfYz-xp9lgbe.png"
-  },
-  {
-    "title": "Joint Statement on sorona.xyz and Vulnerability Disclosures",
-    "source": "Kubernetes Blog",
-    "link": "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
-    "summary": "What Happened On December 10, we learned that a website called sorona.xyz was presenting itself as a channel for the disclosure of Kubernetes and etcd vulnerabilities and providing a bug bounty for those vulnerabilities. They were subsequently contacted and...",
-    "ai": false,
-    "added": "2026-12-16T03:01:48+00:00",
-    "image": ""
-  },
-  {
-    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-    "source": "Hugging Face - Blog",
-    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-    "summary": "(no preview available)",
-    "ai": false,
-    "added": "2026-12-16T03:01:48+00:00",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/668e37fd9c9aa124a3c867e8/B6XIdSgjxasvDx-HgSSHe.png"
   }
 ]
