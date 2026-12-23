@@ -1,5 +1,50 @@
 [
   {
+    "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+    "source": "Cloudflare Blog",
+    "link": "https://blog.cloudflare.com/tepd-disaggregation/",
+    "summary": "Concept / Topic: Multimodal LLM scaling via TEPD disaggregation.\nHow it works: Decouples CPU tokenization and GPU vision encoding into independent services before prefill and decode.\nKey Takeaway / Skill learned: Disaggregating preprocessing avoids GPU memory contention, optimizes KV caching, and reduces TTFT.\nCategory: AI & SRE",
+    "ai": true,
+    "added": "2026-12-23T20:48:16+00:00",
+    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAJ6HV0WYQWZKG79CXS8XZ7X.png"
+  },
+  {
+    "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+    "source": "Cloudflare Blog",
+    "link": "https://blog.cloudflare.com/tepd-disaggregation/",
+    "summary": "Concept / Topic: TEPD (tokenize-encode-prefill-decode) disaggregation for multimodal LLMs.\nHow it works: Decouples CPU tokenization and GPU vision encoding from prefill and decode into independently scaled services.\nKey Takeaway / Skill learned: Isolating preprocessing prevents GPU memory contention, improves caching, and significantly reduces TTFT.\nCategory: AI & SRE",
+    "ai": true,
+    "added": "2026-12-23T20:48:16+00:00",
+    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAJ6HV0WYQWZKG79CXS8XZ7X.png"
+  },
+  {
+    "title": "A Penny for Your Bots",
+    "source": "The Fly Blog",
+    "link": "https://fly.io/blog/a-penny-for-your-bots/",
+    "summary": "Concept / Topic: Fly.io Sprites pricing and isolated execution environments.\nHow it works: Sprites sleep when idle and bill purely for utilized CPU, held memory, and storage instead of pre-allocated capacity.\nKey Takeaway / Skill learned: Cost-effectively run automated agent tasks, builds, and untrusted code in isolated, self-pausing sandboxes.\nCategory: DevOps",
+    "ai": true,
+    "added": "2026-12-23T20:48:16+00:00",
+    "image": "https://fly.io/blog/a-penny-for-your-bots/assets/shocked-ghost-handed-a-bill-by-bird-0337.webp"
+  },
+  {
+    "title": "Transforming raw NMR spectra into precise molecular structures",
+    "source": "The latest research from Google",
+    "link": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+    "summary": "What happened: Google Research introduced an agentic AI system that decodes raw NMR spectra into 3D molecular structures.\nWhy: Mapping NMR data to molecular structures is challenging because millions of candidate isomers create overlapping spectral signals.\nLesson: Combining multi-agent critique loops with physics simulations yielded a 95% top-1 exact match on tough benchmarks.\nCategory: AI & SRE",
+    "ai": true,
+    "added": "2026-12-23T20:48:16+00:00",
+    "image": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg"
+  },
+  {
+    "title": "Animating worlds",
+    "source": "OpenAI News",
+    "link": "https://openai.com/index/animating-worlds",
+    "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "ai": false,
+    "added": "2026-12-23T20:48:16+00:00",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&amp;h=900&amp;fit=fill"
+  },
+  {
     "title": "How we built UDP flood protection for Cloudflare Realtime",
     "source": "Cloudflare Blog",
     "link": "https://blog.cloudflare.com/dos-protection-stun-turn/",
@@ -493,50 +538,5 @@
     "ai": true,
     "added": "2026-12-17T19:49:42+00:00",
     "image": "https://fly.io/blog/sprites-2/assets/bird-in-a-hat-under-floating-domed-cities.webp"
-  },
-  {
-    "title": "Sovereignty you can verify: How Microsoft and Intel\u00ae build trust into every layer",
-    "source": "Microsoft Azure Blog",
-    "link": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
-    "summary": "AI has expanded digital sovereignty beyond where data lives. Learn how Microsoft Sovereign Cloud and Intel help organizations apply the right control to every workload and verify that control is working, from silicon to cloud. The post Sovereignty you can...",
-    "ai": false,
-    "added": "2026-12-17T14:30:31+00:00",
-    "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Blog-Banner-Image_1920x1080_2-Official-Microsoft-x-Intel-Blog-Banner.png"
-  },
-  {
-    "title": "Course: Kubernetes 101",
-    "source": "iximiuz Labs \u2014 All new posts",
-    "link": "https://labs.iximiuz.com/courses/kubernetes-101-975b3f87",
-    "summary": "This course is the hands-on half of Kubernetes 101 , a book that builds a whole shop on Kubernetes, piece by piece. It is 44 lessons spread across 15 modules , and seven of them lead to a challenge. The last one closes the course: the final challenge. Each...",
-    "ai": false,
-    "added": "2026-12-17T14:30:31+00:00",
-    "image": "https://labs.iximiuz.com/cdn-cgi/image/width=1200,quality=80,fit=scale-down,format=auto/content/files/courses/kubernetes-101-975b3f87/__static__/cover.jpg?v=1797495319522"
-  },
-  {
-    "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
-    "source": "The Berkeley Artificial Intelligence Research Blog",
-    "link": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
-    "summary": "Epoch 0 Epoch 50 Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL post-training method for diffusion image generators. We made a few observations about the structure...",
-    "ai": false,
-    "added": "2026-12-17T14:30:31+00:00",
-    "image": "https://bair.berkeley.edu/static/blog/fdfo/card.jpg"
-  },
-  {
-    "title": "Isolating, observing and controlling AI agents",
-    "source": "Netflix TechBlog - Medium",
-    "link": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
-    "summary": "How Netflix sandboxed agents without slowing developers down Alex Burnos , Ian Haken , Josh Leder , Justice Cassel , Scott Behrens At Netflix we embrace AI agents for tasks ranging from internal productivity to member-facing workflows. Our infrastructure...",
-    "ai": false,
-    "added": "2026-12-17T14:30:31+00:00",
-    "image": ""
-  },
-  {
-    "title": "Isolating, observing and controlling AI agents",
-    "source": "Netflix TechBlog - Medium",
-    "link": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
-    "summary": "How Netflix sandboxed agents without slowing developers down Alex Burnos , Ian Haken , Josh Leder , Justice Cassel , Scott Behrens At Netflix we embrace AI agents for tasks ranging from internal productivity to member-facing workflows. Our infrastructure...",
-    "ai": false,
-    "added": "2026-12-17T14:30:31+00:00",
-    "image": ""
   }
 ]
