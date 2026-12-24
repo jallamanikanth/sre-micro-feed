@@ -603,5 +603,10 @@
   "https://blog.cloudflare.com/tepd-disaggregation/",
   "https://fly.io/blog/a-penny-for-your-bots/",
   "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
-  "https://openai.com/index/animating-worlds"
+  "https://openai.com/index/animating-worlds",
+  "https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/",
+  "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
+  "https://openai.com/index/surprising-agent-behavior-in-eim1",
+  "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+  "https://openai.com/index/openai-safety-cases-update"
 ]

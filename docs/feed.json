@@ -1,5 +1,50 @@
 [
   {
+    "title": "Building partition-aware infrastructure as code for the AWS European Sovereign Cloud",
+    "source": "AWS Architecture Blog",
+    "link": "https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/",
+    "summary": "Build one CDK or Terraform codebase and one pipeline that deploy the same workload to AWS Regions and to the AWS European Sovereign Cloud. This post covers four principles for partition-aware infrastructure as code and introduces esc-preflight, an open source...",
+    "ai": false,
+    "added": "2026-12-24T14:58:40+00:00",
+    "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/12/21/ARCHBLOG-1777-featured-image-1121x630.png"
+  },
+  {
+    "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+    "source": "Kubernetes Blog",
+    "link": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
+    "summary": "Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their own process ID (PID) limits. This builds on the node-level PID limiting that has been available since Kubernetes 1.14, filling a gap that cluster operators and application...",
+    "ai": false,
+    "added": "2026-12-24T14:58:40+00:00",
+    "image": ""
+  },
+  {
+    "title": "A Sonnet for Another Machine",
+    "source": "OpenAI News",
+    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "ai": false,
+    "added": "2026-12-24T14:58:40+00:00",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&amp;h=900&amp;fit=fill"
+  },
+  {
+    "title": "Embedding-free topic discovery in Google Shopping",
+    "source": "The latest research from Google",
+    "link": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+    "summary": "Machine Intelligence",
+    "ai": false,
+    "added": "2026-12-24T14:58:40+00:00",
+    "image": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg"
+  },
+  {
+    "title": "An update on OpenAI\u2019s approach to safety cases",
+    "source": "OpenAI News",
+    "link": "https://openai.com/index/openai-safety-cases-update",
+    "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    "ai": false,
+    "added": "2026-12-24T14:58:40+00:00",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&amp;h=900&amp;fit=fill"
+  },
+  {
     "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
     "source": "Cloudflare Blog",
     "link": "https://blog.cloudflare.com/tepd-disaggregation/",
@@ -493,50 +538,5 @@
     "ai": false,
     "added": "2026-12-18T14:07:47+00:00",
     "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Azure-AIPlatform-Dark-2-copy1-scaled.jpg"
-  },
-  {
-    "title": "How we built a composable clinical data layer at Merck & Co., Inc.",
-    "source": "AWS Architecture Blog",
-    "link": "https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/",
-    "summary": "Merck and AWS Professional Services built the Clinical Data Layer, a serverless platform that separates reusable clinical data-processing capabilities from the workflows that use them. This post walks through the architecture and shows how...",
-    "ai": false,
-    "added": "2026-12-17T19:49:42+00:00",
-    "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/12/16/ARCHBLOG-1707-featured-image-1121x630.png"
-  },
-  {
-    "title": "SmolSwarm: learning to collaborate through self-distillation",
-    "source": "Hugging Face - Blog",
-    "link": "https://huggingface.co/blog/smolswarm",
-    "summary": "(no preview available)",
-    "ai": false,
-    "added": "2026-12-17T19:49:42+00:00",
-    "image": "https://huggingface.co/blog/assets/smolswarm/thumbnail.png"
-  },
-  {
-    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-    "source": "Hugging Face - Blog",
-    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
-    "summary": "Concept / Topic: Adding segmentation and text-free pointing to vLLM for Molmo 3.\nHow it works: Implementation details are omitted in the provided text.\nKey Takeaway / Skill learned: Integrating segmentation and pointing capabilities for Molmo 3 in vLLM.\nCategory: Learning & Guides",
-    "ai": true,
-    "added": "2026-12-17T19:49:42+00:00",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/u2YP8FnS0RgYVvNUfoFPG.png"
-  },
-  {
-    "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-    "source": "The GitHub Blog",
-    "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-    "summary": "What happened: Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.\nWhy: A new analysis with Microsoft's AI for Good Lab evaluated coding agent task efficiency.\nLesson: Copilot Fusion can save energy on coding agent tasks.\nCategory: AI & SRE",
-    "ai": true,
-    "added": "2026-12-17T19:49:42+00:00",
-    "image": "https://blog.github.com/media/blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/header.jpg"
-  },
-  {
-    "title": "Sprites 2.0",
-    "source": "The Fly Blog",
-    "link": "https://fly.io/blog/sprites-2/",
-    "summary": "What happened: Fly.io launched Sprites 2.0, offering MicroVMs for AI agents with forking, custom images, and private networking.\nWhy: Sprites 1.0 tied VMs to specific servers, causing capacity bottlenecks when waking sleeping instances.\nLesson: Decoupling compute from custom network-backed storage enables scalable, stateful, and cost-efficient agent infrastructure.\nCategory: AI & SRE",
-    "ai": true,
-    "added": "2026-12-17T19:49:42+00:00",
-    "image": "https://fly.io/blog/sprites-2/assets/bird-in-a-hat-under-floating-domed-cities.webp"
   }
 ]
