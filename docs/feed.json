@@ -1,5 +1,50 @@
 [
   {
+    "title": "The Different Database Shapes and Why They Exist",
+    "source": "ByteByteGo Newsletter",
+    "link": "https://blog.bytebytego.com/p/the-different-database-shapes-and",
+    "summary": "In this article, we\u2019re going to look at how different types of databases handle this type of problem.",
+    "ai": false,
+    "added": "2026-12-24T20:44:57+00:00",
+    "image": ""
+  },
+  {
+    "title": "Claude Sonnet 5.6 and Opus 5.6 are now on GitLab Duo Agent Platform",
+    "source": "GitLab",
+    "link": "https://about.gitlab.com/blog/claude-opus-and-sonnet-5-6-on-gitlab/",
+    "summary": "What happened: GitLab Duo Agent Platform added Anthropic's Claude Sonnet 5.6 and Opus 5.6 models.\nWhy: To provide tailored AI options for both everyday merge requests and complex, multi-service issues.\nLesson: Matching specific models to task complexity maximizes credit efficiency and code resolution accuracy.\nCategory: AI & SRE",
+    "ai": true,
+    "added": "2026-12-24T20:44:57+00:00",
+    "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/v1797944891/xd1cpkjyoaqaoccnmuc8.jpg"
+  },
+  {
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "source": "Hugging Face - Blog",
+    "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "summary": "(no preview available)",
+    "ai": false,
+    "added": "2026-12-24T20:44:57+00:00",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif"
+  },
+  {
+    "title": "Highlights from Git 2.98",
+    "source": "The GitHub Blog",
+    "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+    "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
+    "ai": false,
+    "added": "2026-12-24T20:44:57+00:00",
+    "image": "https://blog.github.com/media/blog/highlights-from-git-2-98/header.png"
+  },
+  {
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "source": "Hugging Face - Blog",
+    "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "summary": "(no preview available)",
+    "ai": false,
+    "added": "2026-12-24T20:44:57+00:00",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png"
+  },
+  {
     "title": "Building partition-aware infrastructure as code for the AWS European Sovereign Cloud",
     "source": "AWS Architecture Blog",
     "link": "https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/",
@@ -493,50 +538,5 @@
     "ai": false,
     "added": "2026-12-18T19:54:03+00:00",
     "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/f_auto,q_auto/Blog/Hero%20Images/ead8c6aecb60321589c95b570ca87c11"
-  },
-  {
-    "title": "Go beyond the diff to catch breaking changes before they merge",
-    "source": "GitLab",
-    "link": "https://about.gitlab.com/blog/code-review-lite-and-standard/",
-    "summary": "As teams write more code with AI agents, more merge requests reach review every day, and AI code review gives each one a first pass. Most AI code reviews focus on the diff. That catches problems in the lines that changed, but not always in the code that...",
-    "ai": false,
-    "added": "2026-12-18T14:07:47+00:00",
-    "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/f_auto,q_auto/z1cjl98a8jmwpozxcapi"
-  },
-  {
-    "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-    "source": "The GitHub Blog",
-    "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-    "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from...",
-    "ai": false,
-    "added": "2026-12-18T14:07:47+00:00",
-    "image": "https://blog.github.com/media/blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/header.png"
-  },
-  {
-    "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
-    "source": "Microsoft Azure Blog",
-    "link": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
-    "summary": "Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design. The post Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale appeared first on Microsoft Azure Blog .",
-    "ai": false,
-    "added": "2026-12-18T14:07:47+00:00",
-    "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Microsoft-Azure-NVIDIA-4.jpg"
-  },
-  {
-    "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
-    "source": "Kubernetes Blog",
-    "link": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
-    "summary": "AI/ML training, batch processing and other distributed workloads need the scheduler to treat a group of Pods as one unit: place all of it or none of it, keep it close together on the network, and preempt it as a whole rather than Pod by Pod. Since Kubernetes...",
-    "ai": false,
-    "added": "2026-12-18T14:07:47+00:00",
-    "image": ""
-  },
-  {
-    "title": "The path from AI spend to AI value runs through your infrastructure",
-    "source": "Microsoft Azure Blog",
-    "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
-    "summary": "At Ignite, Microsoft introduced capabilities across the stack to help organizations manage AI investment. The post The path from AI spend to AI value runs through your infrastructure appeared first on Microsoft Azure Blog .",
-    "ai": false,
-    "added": "2026-12-18T14:07:47+00:00",
-    "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Azure-AIPlatform-Dark-2-copy1-scaled.jpg"
   }
 ]

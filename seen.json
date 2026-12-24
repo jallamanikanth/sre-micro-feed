@@ -608,5 +608,10 @@
   "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
   "https://openai.com/index/surprising-agent-behavior-in-eim1",
   "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
-  "https://openai.com/index/openai-safety-cases-update"
+  "https://openai.com/index/openai-safety-cases-update",
+  "https://blog.bytebytego.com/p/the-different-database-shapes-and",
+  "https://about.gitlab.com/blog/claude-opus-and-sonnet-5-6-on-gitlab/",
+  "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+  "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+  "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
 ]
