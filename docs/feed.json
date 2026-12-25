@@ -1,5 +1,50 @@
 [
   {
+    "title": "Playground: Docker Sandboxes (sbx)",
+    "source": "iximiuz Labs \u2014 All new posts",
+    "link": "https://labs.iximiuz.com/playgrounds/sbx",
+    "summary": "About This Playground A Linux server with Docker Sandboxes ( sbx ) pre-installed. Every sandbox is a microVM with its own kernel, filesystem, and Docker daemon, and its network traffic goes through a policy-enforcing proxy on the host - a safer place to let...",
+    "ai": false,
+    "added": "2026-12-25T14:58:01+00:00",
+    "image": "https://labs.iximiuz.com/og/image/playgrounds/sbx/4907712b.png"
+  },
+  {
+    "title": "Accelerating Meta\u2019s Migration to Post-Quantum Cryptography",
+    "source": "Engineering at Meta",
+    "link": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+    "summary": "We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection. Recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption standards, and it makes sense for us...",
+    "ai": false,
+    "added": "2026-12-25T14:58:01+00:00",
+    "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Acclerating-Post-Quantum-Cryptography-Migration-1.png"
+  },
+  {
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "source": "OpenAI News",
+    "link": "https://openai.com/index/gpt-ada-physics",
+    "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+    "ai": false,
+    "added": "2026-12-25T14:58:01+00:00",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&amp;h=900&amp;fit=fill"
+  },
+  {
+    "title": "The next generation of game development",
+    "source": "OpenAI News",
+    "link": "https://openai.com/index/next-generation-game-development",
+    "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+    "ai": false,
+    "added": "2026-12-25T14:58:01+00:00",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&amp;h=900&amp;fit=fill"
+  },
+  {
+    "title": "What's new in Git 2.98.0?",
+    "source": "GitLab",
+    "link": "https://about.gitlab.com/blog/whats-new-in-git-2-98-0/",
+    "summary": "The Git project released Git 2.98.0 on December 21, 2026. Let's look at some of the highlights of the release, including contributions from the Git team at GitLab. Getting ready for Git 3.0 As we covered in our Git 2.56 article , Git jumps from 2.56 straight...",
+    "ai": false,
+    "added": "2026-12-25T14:58:01+00:00",
+    "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/v1796867529/kqenyfxoaoyhzpctpqyq.png"
+  },
+  {
     "title": "The Different Database Shapes and Why They Exist",
     "source": "ByteByteGo Newsletter",
     "link": "https://blog.bytebytego.com/p/the-different-database-shapes-and",
@@ -493,50 +538,5 @@
     "ai": false,
     "added": "2026-12-19T13:25:32+00:00",
     "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/FY26AE-Azure-Composite-Sky15-001-H.jpg"
-  },
-  {
-    "title": "What our EAB heard about scaling agents without losing trust",
-    "source": "GitLab",
-    "link": "https://about.gitlab.com/blog/executive-advisory-board-scaling-agents-trust/",
-    "summary": "Your teams and their agents are producing more code than ever, and every change still has to be cloned, built, tested, and merged on the platform underneath. That load keeps climbing. Over the past year, GitLab.com customers created 40% more CI/CD pipelines...",
-    "ai": false,
-    "added": "2026-12-18T19:54:03+00:00",
-    "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/f_auto,q_auto/Blog/Hero%20Images/fb8e18b4eab37ba9809566df2665e58c"
-  },
-  {
-    "title": "Adding custom CodeQL queries to Code Scanning",
-    "source": "The GitHub Blog",
-    "link": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
-    "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
-    "ai": false,
-    "added": "2026-12-18T19:54:03+00:00",
-    "image": "https://blog.github.com/media/blog/adding-custom-codeql-queries-to-code-scanning/header.png"
-  },
-  {
-    "title": "Observing BGP during an RPKI outage",
-    "source": "Cloudflare Blog",
-    "link": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
-    "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
-    "ai": false,
-    "added": "2026-12-18T19:54:03+00:00",
-    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MA504YM7XAEJE7CPTZARF1QZ.png"
-  },
-  {
-    "title": "Observing BGP during an RPKI outage",
-    "source": "Cloudflare Blog",
-    "link": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
-    "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
-    "ai": false,
-    "added": "2026-12-18T19:54:03+00:00",
-    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MA504YM7XAEJE7CPTZARF1QZ.png"
-  },
-  {
-    "title": "The NSPM-19 clock is running on your agency's code",
-    "source": "GitLab",
-    "link": "https://about.gitlab.com/blog/nspm-19-clock-running-agency-code/",
-    "summary": "On December 11, 2026, the White House signed National Security Presidential Memorandum 19 (NSPM-19). It gives federal civilian agencies 15 days to name an Action Officer, 30 days to inventory every internet-facing system they run, and 90 days to assess and...",
-    "ai": false,
-    "added": "2026-12-18T19:54:03+00:00",
-    "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/f_auto,q_auto/Blog/Hero%20Images/ead8c6aecb60321589c95b570ca87c11"
   }
 ]
