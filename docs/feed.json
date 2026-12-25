@@ -1,5 +1,50 @@
 [
   {
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "source": "OpenAI News",
+    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "ai": false,
+    "added": "2026-12-25T20:43:13+00:00",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&amp;h=900&amp;fit=fill"
+  },
+  {
+    "title": "Introducing Autonomous WAF: The attack is in the pattern",
+    "source": "Cloudflare Blog",
+    "link": "https://blog.cloudflare.com/autonomous-waf/",
+    "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It\u2019s available in closed beta and will be...",
+    "ai": false,
+    "added": "2026-12-25T20:43:13+00:00",
+    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFQB43SQNKB7JKCEXRGAAV7.png"
+  },
+  {
+    "title": "Introducing Autonomous WAF: The attack is in the pattern",
+    "source": "Cloudflare Blog",
+    "link": "https://blog.cloudflare.com/autonomous-waf/",
+    "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It\u2019s available in closed beta and will be...",
+    "ai": false,
+    "added": "2026-12-25T20:43:13+00:00",
+    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFQB43SQNKB7JKCEXRGAAV7.png"
+  },
+  {
+    "title": "Introducing OpenAI Voyager",
+    "source": "OpenAI News",
+    "link": "https://openai.com/index/voyager",
+    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "ai": false,
+    "added": "2026-12-25T20:43:13+00:00",
+    "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png"
+  },
+  {
+    "title": "Challenge: Migrate a Node.js Container Image to Google's Distroless Images",
+    "source": "iximiuz Labs \u2014 All new posts",
+    "link": "https://labs.iximiuz.com/challenges/docker-migrate-nodejs-image-to-distroless",
+    "summary": "The ~/app directory holds a small Node.js service and the Dockerfile it has been shipped with so far. The app:v1.0.0 image is already built from it. The image works, but it is far from being hardened, and some old Dockerfile habits may get in the way of the...",
+    "ai": false,
+    "added": "2026-12-25T20:43:13+00:00",
+    "image": "https://labs.iximiuz.com/og/image/challenges/docker-migrate-nodejs-image-to-distroless/9dafcadc.png"
+  },
+  {
     "title": "Playground: Docker Sandboxes (sbx)",
     "source": "iximiuz Labs \u2014 All new posts",
     "link": "https://labs.iximiuz.com/playgrounds/sbx",
@@ -493,50 +538,5 @@
     "ai": true,
     "added": "2026-12-19T19:11:47+00:00",
     "image": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg"
-  },
-  {
-    "title": "Generative Recommendation at Netflix with Semantic IDs",
-    "source": "Netflix TechBlog - Medium",
-    "link": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
-    "summary": "By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and Ashish Rastogi A newly released show arrives with a...",
-    "ai": false,
-    "added": "2026-12-19T13:25:32+00:00",
-    "image": ""
-  },
-  {
-    "title": "Generative Recommendation at Netflix with Semantic IDs",
-    "source": "Netflix TechBlog - Medium",
-    "link": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
-    "summary": "By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and Ashish Rastogi A newly released show arrives with a...",
-    "ai": false,
-    "added": "2026-12-19T13:25:32+00:00",
-    "image": ""
-  },
-  {
-    "title": "How we built Intelligent UI in ChatGPT",
-    "source": "OpenAI News",
-    "link": "https://openai.com/index/how-we-built-intelligent-ui",
-    "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-    "ai": false,
-    "added": "2026-12-19T13:25:32+00:00",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&amp;h=900&amp;fit=fill"
-  },
-  {
-    "title": "GitLab.com now supports post-quantum SSH keys",
-    "source": "GitLab",
-    "link": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
-    "summary": "GitLab.com now supports post-quantum SSH keys. With OpenSSH 10.6 or later, every part of the SSH connection you use to push and pull code can now resist attacks from future quantum computers. This article explains what changed, why it matters, and how to add...",
-    "ai": false,
-    "added": "2026-12-19T13:25:32+00:00",
-    "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/v1797628723/n3zdgzfbw4lxqskgkewj.png"
-  },
-  {
-    "title": "Strengthening security through modernization",
-    "source": "Microsoft Azure Blog",
-    "link": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
-    "summary": "Microsoft is accelerating transition to post-quantum cryptography (PQC) across our products and services and working with the industry on standards that protect us all. The post Strengthening security through modernization appeared first on Microsoft Azure...",
-    "ai": false,
-    "added": "2026-12-19T13:25:32+00:00",
-    "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/FY26AE-Azure-Composite-Sky15-001-H.jpg"
   }
 ]
