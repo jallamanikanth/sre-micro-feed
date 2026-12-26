@@ -1,5 +1,50 @@
 [
   {
+    "title": "Tutorial: What Is Dagger and Why You Might Want to Use It",
+    "source": "iximiuz Labs \u2014 All new posts",
+    "link": "https://labs.iximiuz.com/tutorials/what-is-dagger",
+    "summary": "Have you heard that with Dagger you can run your pipelines locally in the same way as they run in CI/CD, that it offers a better way to write automation scripts than mixing bash with YAML, and that endless \"push and pray\" commits stop being the only way to...",
+    "ai": false,
+    "added": "2026-12-26T14:20:26+00:00",
+    "image": "https://labs.iximiuz.com/cdn-cgi/image/width=1200,quality=80,fit=scale-down,format=auto/content/files/tutorials/what-is-dagger/__static__/dagger-detailed.png?v=1798291314922"
+  },
+  {
+    "title": "Tutorial: How Dagger Functions Work: Writing Your First Function and Digging Into Its Runtime",
+    "source": "iximiuz Labs \u2014 All new posts",
+    "link": "https://labs.iximiuz.com/tutorials/how-dagger-functions-work",
+    "summary": "Dagger allows writing automation scripts in regular programming languages. However, at their core, such scripts are just sequences of system commands. Does this mean that with Dagger, our pipelines will become full of exec.Command(\"go\", \"build\", \".\").Run() or...",
+    "ai": false,
+    "added": "2026-12-26T14:20:26+00:00",
+    "image": "https://labs.iximiuz.com/cdn-cgi/image/width=1200,quality=80,fit=scale-down,format=auto/content/files/tutorials/how-dagger-functions-work/__static__/dagger-command-containers.png?v=1798291334131"
+  },
+  {
+    "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
+    "source": "OpenAI News",
+    "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "summary": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "ai": false,
+    "added": "2026-12-26T14:20:26+00:00",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&amp;h=900&amp;fit=fill"
+  },
+  {
+    "title": "Market beyond your means",
+    "source": "OpenAI News",
+    "link": "https://openai.com/index/market-beyond-your-means",
+    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "ai": false,
+    "added": "2026-12-26T14:20:26+00:00",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&amp;h=900&amp;fit=fill"
+  },
+  {
+    "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+    "source": "The Pragmatic Engineer",
+    "link": "https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models/",
+    "summary": "Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. An important first bill, TRACE, has been drafted in the US.",
+    "ai": false,
+    "added": "2026-12-26T14:20:26+00:00",
+    "image": "https://storage.ghost.io/c/39/f8/39f85cc7-8637-40fc-a57c-f45754453717/content/images/2023/05/Big-Tech---startups---from-the-inside.png"
+  },
+  {
     "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
     "source": "OpenAI News",
     "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
@@ -493,50 +538,5 @@
     "ai": false,
     "added": "2026-12-20T13:36:00+00:00",
     "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&amp;h=900&amp;fit=fill"
-  },
-  {
-    "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
-    "source": "Kubernetes Blog",
-    "link": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
-    "summary": "With the recent release Kubernetes v1.38, file user ownership (UID) fields for configMap , secret , downwardAPI and projected volumes were promoted to beta. This feature is enabled by default via the AtomicWriteVolumeUserFields feature gate. The problem Many...",
-    "ai": false,
-    "added": "2026-12-19T19:11:47+00:00",
-    "image": ""
-  },
-  {
-    "title": "Challenge: Find the Busiest Pod, the Hungriest Container, and the Missing Pod",
-    "source": "iximiuz Labs \u2014 All new posts",
-    "link": "https://labs.iximiuz.com/challenges/find-busiest-pod-hungriest-container-missing-pod-cdff4da3",
-    "summary": "Scenario The observatory namespace runs the data pipeline of a small observatory. Users report that the pipeline is slow, and the alert-relay service has not sent a single alert since its last deploy. Before anyone touches the workloads, the on-call engineer...",
-    "ai": false,
-    "added": "2026-12-19T19:11:47+00:00",
-    "image": "https://labs.iximiuz.com/cdn-cgi/image/width=1200,quality=80,fit=scale-down,format=auto/content/files/challenges/find-busiest-pod-hungriest-container-missing-pod-cdff4da3/__static__/cover.png?v=1797336960430"
-  },
-  {
-    "title": "Kubernetes v1.38: The Lotus of the Heart",
-    "source": "Kubernetes Blog",
-    "link": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
-    "summary": "What happened: Kubernetes v1.38 released with 69 enhancements, including 12 graduating to Stable.\nWhy: Updates introduce shared Pod-level resources, partitionable DRA devices, and locked-on WebSocket streaming.\nLesson: Review swap behavior before upgrading if using LimitedSwap, and prepare for mandatory WebSockets over SPDY.\nCategory: DevOps",
-    "ai": true,
-    "added": "2026-12-19T19:11:47+00:00",
-    "image": ""
-  },
-  {
-    "title": "EP237: Top AI Lab Model Families",
-    "source": "ByteByteGo Newsletter",
-    "link": "https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families",
-    "summary": "Concept / Topic: AI model families, agent production pipelines, and serving efficiency.\nHow it works: Teams deploy agents via CI/CD eval gates, load modular skills on demand, and optimize inference using caching and quantization.\nKey Takeaway / Skill learned: Build cost-effective AI systems by standardizing eval-driven pipelines and dynamically managing prompt context.\nCategory: AI & SRE",
-    "ai": true,
-    "added": "2026-12-19T19:11:47+00:00",
-    "image": ""
-  },
-  {
-    "title": "Why Europe\u2019s search data sharing mandate puts users\u2019 privacy at risk",
-    "source": "The latest research from Google",
-    "link": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
-    "summary": "What happened: Google found EU DMA search data sharing rules severely compromise European user privacy.\nWhy: Mandated anonymization checks isolated word frequencies rather than full query context, allowing easy re-identification.\nLesson: Ad-hoc data masking fails; privacy mandates require proven frameworks like differential privacy.\nCategory: General",
-    "ai": true,
-    "added": "2026-12-19T19:11:47+00:00",
-    "image": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg"
   }
 ]
