@@ -1,5 +1,50 @@
 [
   {
+    "title": "A year in milliseconds: 2026 Radar Year in Review",
+    "source": "Cloudflare Blog",
+    "link": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+    "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+    "ai": false,
+    "added": "2026-12-27T19:54:33+00:00",
+    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9XX59W4C2Y41AKC939Q99GG.png"
+  },
+  {
+    "title": "A year in milliseconds: 2026 Radar Year in Review",
+    "source": "Cloudflare Blog",
+    "link": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+    "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+    "ai": false,
+    "added": "2026-12-27T19:54:33+00:00",
+    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9XX59W4C2Y41AKC939Q99GG.png"
+  },
+  {
+    "title": "Hugging Face Memo Series",
+    "source": "Hugging Face - Blog",
+    "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "summary": "(no preview available)",
+    "ai": false,
+    "added": "2026-12-27T19:54:33+00:00",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/69e4f82040d9346df5107200/n5Q0fFQLJjq-wA6Sfpd6g.png"
+  },
+  {
+    "title": "Raising Agents With Nous Research",
+    "source": "The Fly Blog",
+    "link": "https://fly.io/blog/raising-agents-with-nous-research/",
+    "summary": "Sprites 2.0 is the latest update to our computers-for-agents platform. That platform now gives every agent a Sprite, a fast, forkable computer of its own, alongside Fly Machines for services that need to run around the clock and Managed Postgres for the data...",
+    "ai": false,
+    "added": "2026-12-27T19:54:33+00:00",
+    "image": "https://fly.io/blog/raising-agents-with-nous-research/assets/girl-with-headphones-riding-a-giant-bird-2566.webp"
+  },
+  {
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "source": "Hugging Face - Blog",
+    "link": "https://huggingface.co/blog/tokenizers-v1-release",
+    "summary": "(no preview available)",
+    "ai": false,
+    "added": "2026-12-27T19:54:33+00:00",
+    "image": "https://huggingface.co/blog/assets/tokenizers-v1-release/thumbnail.gif"
+  },
+  {
     "title": "GitLab 19.7 released",
     "source": "GitLab",
     "link": "https://docs.gitlab.com/releases/19/gitlab-19-7-released/",
@@ -493,50 +538,5 @@
     "ai": false,
     "added": "2026-12-22T15:09:09+00:00",
     "image": ""
-  },
-  {
-    "title": "SRE Weekly Issue #548",
-    "source": "SRE WEEKLY",
-    "link": "https://sreweekly.com/sre-weekly-issue-548/",
-    "summary": "View on sreweekly.com A message from our sponsor, Honeycomb: More telemetry doesn\u2019t automatically mean better reliability. Learn how to build observability practices that help SREs find meaningful signals, improve instrumentation, and make smarter SLO...",
-    "ai": false,
-    "added": "2026-12-21T17:00:24+00:00",
-    "image": ""
-  },
-  {
-    "title": "SRE Weekly Issue #548",
-    "source": "SRE WEEKLY",
-    "link": "https://sreweekly.com/sre-weekly-issue-548/",
-    "summary": "View on sreweekly.com A message from our sponsor, Honeycomb: More telemetry doesn\u2019t automatically mean better reliability. Learn how to build observability practices that help SREs find meaningful signals, improve instrumentation, and make smarter SLO...",
-    "ai": false,
-    "added": "2026-12-21T17:00:24+00:00",
-    "image": ""
-  },
-  {
-    "title": "These are the Copilot skills GitHub employees use every day",
-    "source": "The GitHub Blog",
-    "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
-    "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
-    "ai": false,
-    "added": "2026-12-21T17:00:24+00:00",
-    "image": "https://blog.github.com/media/blog/these-are-the-copilot-skills-github-employees-use-every-day/header.png"
-  },
-  {
-    "title": "Introducing global rate limiting",
-    "source": "Cloudflare Blog",
-    "link": "https://blog.cloudflare.com/global-rate-limiting/",
-    "summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
-    "ai": false,
-    "added": "2026-12-21T17:00:24+00:00",
-    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MA5RPSS37N76E9EDWWFNHQVF.png"
-  },
-  {
-    "title": "Introducing global rate limiting",
-    "source": "Cloudflare Blog",
-    "link": "https://blog.cloudflare.com/global-rate-limiting/",
-    "summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
-    "ai": false,
-    "added": "2026-12-21T17:00:24+00:00",
-    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MA5RPSS37N76E9EDWWFNHQVF.png"
   }
 ]
