@@ -1,5 +1,50 @@
 [
   {
+    "title": "Re-architecting GitHub\u2019s DNS: Building a simpler, more resilient stack",
+    "source": "The GitHub Blog",
+    "link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+    "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro\u2026 The post Re-architecting GitHub\u2019s DNS: Building a simpler,...",
+    "ai": false,
+    "added": "2026-12-28T17:58:32+00:00",
+    "image": "https://blog.github.com/media/blog/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/header.png"
+  },
+  {
+    "title": "SRE Weekly Issue #549",
+    "source": "SRE WEEKLY",
+    "link": "https://sreweekly.com/sre-weekly-issue-549/",
+    "summary": "View on sreweekly.com A message from our sponsor, incident.io: Security incidents are up, and so is the toll on responders: Out-of-hours work: about half of responders Two incidents in one day: 38%, up from 18% Incidents take 20% of responders\u2019 work week Read...",
+    "ai": false,
+    "added": "2026-12-28T17:58:32+00:00",
+    "image": ""
+  },
+  {
+    "title": "SRE Weekly Issue #549",
+    "source": "SRE WEEKLY",
+    "link": "https://sreweekly.com/sre-weekly-issue-549/",
+    "summary": "View on sreweekly.com A message from our sponsor, incident.io: Security incidents are up, and so is the toll on responders: Out-of-hours work: about half of responders Two incidents in one day: 38%, up from 18% Incidents take 20% of responders\u2019 work week Read...",
+    "ai": false,
+    "added": "2026-12-28T17:58:32+00:00",
+    "image": ""
+  },
+  {
+    "title": "Astryx: Building a Design System With the Community",
+    "source": "Engineering at Meta",
+    "link": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+    "summary": "In June 2026, we open-sourced Astryx, a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents. In...",
+    "ai": false,
+    "added": "2026-12-28T17:58:32+00:00",
+    "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Astryx-Building-a-Design-System-With-the-Community-hero.png"
+  },
+  {
+    "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+    "source": "Netflix TechBlog - Medium",
+    "link": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
+    "summary": "How we rebuilt the platform that runs machine learning over every title Netflix receives \u2014 creating assets like artwork, clips and synopses, and extracting insights like tags and maturity ratings \u2014 and found that most of our pipeline was waiting. Dewang...",
+    "ai": false,
+    "added": "2026-12-28T17:58:32+00:00",
+    "image": ""
+  },
+  {
     "title": "A year in milliseconds: 2026 Radar Year in Review",
     "source": "Cloudflare Blog",
     "link": "https://blog.cloudflare.com/radar-2026-year-in-review/",
@@ -493,50 +538,5 @@
     "ai": true,
     "added": "2026-12-22T20:55:55+00:00",
     "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&amp;h=900&amp;fit=fill"
-  },
-  {
-    "title": "Hardening Neural Networks for Space",
-    "source": "The Berkeley Artificial Intelligence Research Blog",
-    "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-    "summary": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments\u2014places where the hardware itself is hard to protect, like spacecraft, particle...",
-    "ai": false,
-    "added": "2026-12-22T15:09:09+00:00",
-    "image": "https://bair.berkeley.edu/static/blog/hardening-intelligence/card.jpg"
-  },
-  {
-    "title": "Learning Continually from Inference Compute",
-    "source": "The Berkeley Artificial Intelligence Research Blog",
-    "link": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
-    "summary": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\)...",
-    "ai": false,
-    "added": "2026-12-22T15:09:09+00:00",
-    "image": "https://bair.berkeley.edu/static/blog/population-serving/card.png"
-  },
-  {
-    "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
-    "source": "Kubernetes Blog",
-    "link": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
-    "summary": "Kubernetes has always been rather strict when it comes to backwards compatibility. You can read about it in the version skew policy or in the deprecation policy . On the one hand, this strong guarantee ensures that our users can always rely on kubectl's...",
-    "ai": false,
-    "added": "2026-12-22T15:09:09+00:00",
-    "image": ""
-  },
-  {
-    "title": "Opening an OpenAI Office in Canada",
-    "source": "OpenAI News",
-    "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-    "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-    "ai": false,
-    "added": "2026-12-22T15:09:09+00:00",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&amp;h=900&amp;fit=fill"
-  },
-  {
-    "title": "Building a Real-Time Ads Entity Graph",
-    "source": "Netflix TechBlog - Medium",
-    "link": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
-    "summary": "By: Gerard Taylor , George Pesmazoglou , Alejandro Quesada and Nathaniel Navarro Everything in Netflix Ads today hangs off a chain of ~100M relationships between 245 entity types and ~65M entity instances. An advertiser buys through one or more ad accounts,...",
-    "ai": false,
-    "added": "2026-12-22T15:09:09+00:00",
-    "image": ""
   }
 ]
