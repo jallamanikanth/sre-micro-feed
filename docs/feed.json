@@ -1,5 +1,50 @@
 [
   {
+    "title": "Best practices for Well-Architected optimization with AWS Ops Agent \u2013 Part 1",
+    "source": "AWS Architecture Blog",
+    "link": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-1/",
+    "summary": "Well-Architected optimization, from AWS Support and integrated with AWS Ops Agent, continuously analyzes your accounts and delivers prioritized recommendations across cost, security, resilience, and performance. In this first post of a three-part series,...",
+    "ai": false,
+    "added": "2026-12-30T21:29:57+00:00",
+    "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/12/30/1780-1.png"
+  },
+  {
+    "title": "Tutorial: Writing Raw HTTP Requests",
+    "source": "iximiuz Labs \u2014 All new posts",
+    "link": "https://labs.iximiuz.com/tutorials/http-requests-using-socat-37621c40",
+    "summary": "This tutorial shows what a raw HTTP request looks like and how to craft different variants of it without using any programming languages or SDKs Docs and Reference: Socat Manual HTTP Message Exchange Example Introduction HTTP (HyperText Transfer Protocol) is...",
+    "ai": false,
+    "added": "2026-12-30T21:29:57+00:00",
+    "image": "https://labs.iximiuz.com/og/image/tutorials/http-requests-using-socat-37621c40/f8bbf09d.png"
+  },
+  {
+    "title": "Best practices for Well-Architected optimization with AWS Ops Agent \u2013 Part 3",
+    "source": "AWS Architecture Blog",
+    "link": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-3/",
+    "summary": "In the final post of the series, put your Well-Architected optimization recommendations to work with AWS Ops Agent: ask the agent about them, apply fixes through change control, share optimization profiles with workload teams, report across your organization,...",
+    "ai": false,
+    "added": "2026-12-30T21:29:57+00:00",
+    "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/12/30/1780-3.png"
+  },
+  {
+    "title": "How DoorDash Uses a Transformer to Decide Which Stores We See First",
+    "source": "ByteByteGo Newsletter",
+    "link": "https://blog.bytebytego.com/p/how-doordash-uses-a-transformer-to",
+    "summary": "In this article, we\u2019re going to look at how DoorDash developed its first Transformer for homepage store ranking.",
+    "ai": false,
+    "added": "2026-12-30T21:29:57+00:00",
+    "image": ""
+  },
+  {
+    "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+    "source": "The GitHub Blog",
+    "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+    "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
+    "ai": false,
+    "added": "2026-12-30T21:29:57+00:00",
+    "image": "https://blog.github.com/media/blog/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/header.png"
+  },
+  {
     "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
     "source": "Kubernetes Blog",
     "link": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
@@ -493,50 +538,5 @@
     "ai": false,
     "added": "2026-12-24T14:58:40+00:00",
     "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&amp;h=900&amp;fit=fill"
-  },
-  {
-    "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
-    "source": "Cloudflare Blog",
-    "link": "https://blog.cloudflare.com/tepd-disaggregation/",
-    "summary": "Concept / Topic: Multimodal LLM scaling via TEPD disaggregation.\nHow it works: Decouples CPU tokenization and GPU vision encoding into independent services before prefill and decode.\nKey Takeaway / Skill learned: Disaggregating preprocessing avoids GPU memory contention, optimizes KV caching, and reduces TTFT.\nCategory: AI & SRE",
-    "ai": true,
-    "added": "2026-12-23T20:48:16+00:00",
-    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAJ6HV0WYQWZKG79CXS8XZ7X.png"
-  },
-  {
-    "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
-    "source": "Cloudflare Blog",
-    "link": "https://blog.cloudflare.com/tepd-disaggregation/",
-    "summary": "Concept / Topic: TEPD (tokenize-encode-prefill-decode) disaggregation for multimodal LLMs.\nHow it works: Decouples CPU tokenization and GPU vision encoding from prefill and decode into independently scaled services.\nKey Takeaway / Skill learned: Isolating preprocessing prevents GPU memory contention, improves caching, and significantly reduces TTFT.\nCategory: AI & SRE",
-    "ai": true,
-    "added": "2026-12-23T20:48:16+00:00",
-    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAJ6HV0WYQWZKG79CXS8XZ7X.png"
-  },
-  {
-    "title": "A Penny for Your Bots",
-    "source": "The Fly Blog",
-    "link": "https://fly.io/blog/a-penny-for-your-bots/",
-    "summary": "Concept / Topic: Fly.io Sprites pricing and isolated execution environments.\nHow it works: Sprites sleep when idle and bill purely for utilized CPU, held memory, and storage instead of pre-allocated capacity.\nKey Takeaway / Skill learned: Cost-effectively run automated agent tasks, builds, and untrusted code in isolated, self-pausing sandboxes.\nCategory: DevOps",
-    "ai": true,
-    "added": "2026-12-23T20:48:16+00:00",
-    "image": "https://fly.io/blog/a-penny-for-your-bots/assets/shocked-ghost-handed-a-bill-by-bird-0337.webp"
-  },
-  {
-    "title": "Transforming raw NMR spectra into precise molecular structures",
-    "source": "The latest research from Google",
-    "link": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
-    "summary": "What happened: Google Research introduced an agentic AI system that decodes raw NMR spectra into 3D molecular structures.\nWhy: Mapping NMR data to molecular structures is challenging because millions of candidate isomers create overlapping spectral signals.\nLesson: Combining multi-agent critique loops with physics simulations yielded a 95% top-1 exact match on tough benchmarks.\nCategory: AI & SRE",
-    "ai": true,
-    "added": "2026-12-23T20:48:16+00:00",
-    "image": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg"
-  },
-  {
-    "title": "Animating worlds",
-    "source": "OpenAI News",
-    "link": "https://openai.com/index/animating-worlds",
-    "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-    "ai": false,
-    "added": "2026-12-23T20:48:16+00:00",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&amp;h=900&amp;fit=fill"
   }
 ]
