@@ -1,5 +1,50 @@
 [
   {
+    "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+    "source": "Kubernetes Blog",
+    "link": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+    "summary": "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame. This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from etcd . Closing this gap exposed a very different bottleneck....",
+    "ai": false,
+    "added": "2026-12-30T15:21:12+00:00",
+    "image": ""
+  },
+  {
+    "title": "How is AI changing the way we build software? Essays from software engineers",
+    "source": "The Pragmatic Engineer",
+    "link": "https://blog.pragmaticengineer.com/how-is-ai-changing-the-way-we-build-software-essays-from-software-engineers/",
+    "summary": "How is AI changing the way we build software? Excerpts from six category winners of our recent essay contest, with links to 80 more by software engineers and experts",
+    "ai": false,
+    "added": "2026-12-30T15:21:12+00:00",
+    "image": "https://storage.ghost.io/c/39/f8/39f85cc7-8637-40fc-a57c-f45754453717/content/images/size/w1200/2026/12/HaoMMLkWoAATK8x.jpeg"
+  },
+  {
+    "title": "Challenge: Recover a Broken Flux Release With Helm",
+    "source": "iximiuz Labs \u2014 All new posts",
+    "link": "https://labs.iximiuz.com/challenges/recover-a-broken-flux-release-with-helm-669ade37",
+    "summary": "Scenario The platform team runs Flux on this cluster as the Helm release flux in the gitops namespace. Earlier today, an upgrade of flux went wrong, and Flux stopped fetching from Git. Someone tried to fix it, but Flux is still broken. Someone also installed...",
+    "ai": false,
+    "added": "2026-12-30T15:21:12+00:00",
+    "image": "https://labs.iximiuz.com/cdn-cgi/image/width=1200,quality=80,fit=scale-down,format=auto/content/files/challenges/recover-a-broken-flux-release-with-helm-669ade37/__static__/cover.png?v=1798561042323"
+  },
+  {
+    "title": "Challenge: Update an App's Settings With a Helm Values File",
+    "source": "iximiuz Labs \u2014 All new posts",
+    "link": "https://labs.iximiuz.com/challenges/update-an-app-with-a-helm-values-file-b524703d",
+    "summary": "Scenario A small ferry terminal shows its arrivals board with podinfo , a tiny web app that can display a banner message. The board runs in the harbor namespace as the Helm release arrivals-board , installed with the chart's default settings. The chart comes...",
+    "ai": false,
+    "added": "2026-12-30T15:21:12+00:00",
+    "image": "https://labs.iximiuz.com/cdn-cgi/image/width=1200,quality=80,fit=scale-down,format=auto/content/files/challenges/update-an-app-with-a-helm-values-file-b524703d/__static__/cover.png?v=1798561039533"
+  },
+  {
+    "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+    "source": "The GitHub Blog",
+    "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+    "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things...",
+    "ai": false,
+    "added": "2026-12-30T15:21:12+00:00",
+    "image": "https://blog.github.com/media/blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/header.png"
+  },
+  {
     "title": "GitHub alternatives for the \"AI era\"",
     "source": "The Pragmatic Engineer",
     "link": "https://blog.pragmaticengineer.com/github-alternatives-for-the-ai-era/",
@@ -493,50 +538,5 @@
     "ai": false,
     "added": "2026-12-23T20:48:16+00:00",
     "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&amp;h=900&amp;fit=fill"
-  },
-  {
-    "title": "How we built UDP flood protection for Cloudflare Realtime",
-    "source": "Cloudflare Blog",
-    "link": "https://blog.cloudflare.com/dos-protection-stun-turn/",
-    "summary": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
-    "ai": false,
-    "added": "2026-12-23T15:00:38+00:00",
-    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFFRPR2K4WF7WW1R77VWVXS.png"
-  },
-  {
-    "title": "How we built UDP flood protection for Cloudflare Realtime",
-    "source": "Cloudflare Blog",
-    "link": "https://blog.cloudflare.com/dos-protection-stun-turn/",
-    "summary": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
-    "ai": false,
-    "added": "2026-12-23T15:00:38+00:00",
-    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFFRPR2K4WF7WW1R77VWVXS.png"
-  },
-  {
-    "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world\u2019s hardest problems, from the cloud customers trust",
-    "source": "Microsoft Azure Blog",
-    "link": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
-    "summary": "OpenAI's GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers. The post GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world\u2019s hardest problems, from the cloud customers trust appeared first on...",
-    "ai": false,
-    "added": "2026-12-23T15:00:38+00:00",
-    "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/GPT-Ada_GPT-6.3_Astra_Blog_Header_3840x2160-1024x576.png"
-  },
-  {
-    "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
-    "source": "Kubernetes Blog",
-    "link": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
-    "summary": "A seccomp profile restricts which system calls a container can make. Kubernetes v1.38 lets a Pod pull its seccomp profile from an OCI registry, the same way it pulls its container images. With the alpha SecurityProfileOCI feature gate enabled, you set the...",
-    "ai": false,
-    "added": "2026-12-23T15:00:38+00:00",
-    "image": ""
-  },
-  {
-    "title": "How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore",
-    "source": "AWS Architecture Blog",
-    "link": "https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/",
-    "summary": "QyrusAI built AI Session on Amazon Bedrock AgentCore and AWS Device Farm and estimates it lowers mobile testing costs by 79%, with reviewable evidence from real Android and iOS devices. See how QyrusAI turns a natural-language test objective into a managed,...",
-    "ai": false,
-    "added": "2026-12-23T15:00:38+00:00",
-    "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/12/21/ARCHBLOG-1709-featured-image-1121x630.png"
   }
 ]
