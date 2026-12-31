@@ -663,5 +663,10 @@
   "https://labs.iximiuz.com/tutorials/http-requests-using-socat-37621c40",
   "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-3/",
   "https://blog.bytebytego.com/p/how-doordash-uses-a-transformer-to",
-  "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/"
+  "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+  "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-2/",
+  "https://labs.iximiuz.com/challenges/expose-postgresql-statefulset-to-its-clients-2603b46d",
+  "https://labs.iximiuz.com/challenges/trace-overnight-failures-through-container-logs-4f2ed85f",
+  "http://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+  "https://blog.cloudflare.com/terms-and-privacy-policy-update/"
 ]

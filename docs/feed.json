@@ -1,5 +1,50 @@
 [
   {
+    "title": "Best practices for Well-Architected optimization with AWS Ops Agent \u2013 Part 2",
+    "source": "AWS Architecture Blog",
+    "link": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-2/",
+    "summary": "Part 2 of the series goes deeper into tuning Well-Architected optimization in AWS Ops Agent: define application context and boundaries, choose Well-Architected pillars, write goals it can rank against, and turn on the data sources that sharpen recommendations...",
+    "ai": false,
+    "added": "2026-12-31T15:31:15+00:00",
+    "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/12/30/1780-2.png"
+  },
+  {
+    "title": "Challenge: Connect Two Apps to a PostgreSQL StatefulSet",
+    "source": "iximiuz Labs \u2014 All new posts",
+    "link": "https://labs.iximiuz.com/challenges/expose-postgresql-statefulset-to-its-clients-2603b46d",
+    "summary": "Scenario The team has just moved a small stock service to this cluster, into the inventory namespace. The pg StatefulSet runs a PostgreSQL database that listens on port 5432 . The inventory-api app writes new items to it, and the reports app counts them. All...",
+    "ai": false,
+    "added": "2026-12-31T15:31:15+00:00",
+    "image": "https://labs.iximiuz.com/cdn-cgi/image/width=1200,quality=80,fit=scale-down,format=auto/content/files/challenges/expose-postgresql-statefulset-to-its-clients-2603b46d/__static__/cover.png?v=1798691700283"
+  },
+  {
+    "title": "Challenge: Trace Overnight Failures Through Container Logs",
+    "source": "iximiuz Labs \u2014 All new posts",
+    "link": "https://labs.iximiuz.com/challenges/trace-overnight-failures-through-container-logs-4f2ed85f",
+    "summary": "Scenario The shop namespace runs the backend of an online shop. During the night, three things went wrong. The payments API crashed and restarted. A sidecar in the orders Pod rejected a request. One of the three worker replicas failed a job. The...",
+    "ai": false,
+    "added": "2026-12-31T15:31:15+00:00",
+    "image": "https://labs.iximiuz.com/cdn-cgi/image/width=1200,quality=80,fit=scale-down,format=auto/content/files/challenges/trace-overnight-failures-through-container-logs-4f2ed85f/__static__/cover.png?v=1798655675668"
+  },
+  {
+    "title": "Performance Prompts",
+    "source": "Brendan Gregg's Blog",
+    "link": "http://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+    "summary": "We've entered a new performance engineering era, one focused on AI prompts, skills, and agents. This is the third era I've encountered after performance math (1960s-2000s) and performance tools (2000s-2020s). I recently gave a couple of talks about this,...",
+    "ai": false,
+    "added": "2026-12-31T15:31:15+00:00",
+    "image": ""
+  },
+  {
+    "title": "Building for the next era: Updates to Cloudflare\u2019s Privacy Policy and Subscription Agreements",
+    "source": "Cloudflare Blog",
+    "link": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+    "summary": "AI-driven attacks now move in minutes. We\u2019ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
+    "ai": false,
+    "added": "2026-12-31T15:31:15+00:00",
+    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9KZBY18DHAB9J6ZXHA84035.png"
+  },
+  {
     "title": "Best practices for Well-Architected optimization with AWS Ops Agent \u2013 Part 1",
     "source": "AWS Architecture Blog",
     "link": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-1/",
@@ -493,50 +538,5 @@
     "ai": false,
     "added": "2026-12-24T20:44:57+00:00",
     "image": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png"
-  },
-  {
-    "title": "Building partition-aware infrastructure as code for the AWS European Sovereign Cloud",
-    "source": "AWS Architecture Blog",
-    "link": "https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/",
-    "summary": "Build one CDK or Terraform codebase and one pipeline that deploy the same workload to AWS Regions and to the AWS European Sovereign Cloud. This post covers four principles for partition-aware infrastructure as code and introduces esc-preflight, an open source...",
-    "ai": false,
-    "added": "2026-12-24T14:58:40+00:00",
-    "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/12/21/ARCHBLOG-1777-featured-image-1121x630.png"
-  },
-  {
-    "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
-    "source": "Kubernetes Blog",
-    "link": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
-    "summary": "Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their own process ID (PID) limits. This builds on the node-level PID limiting that has been available since Kubernetes 1.14, filling a gap that cluster operators and application...",
-    "ai": false,
-    "added": "2026-12-24T14:58:40+00:00",
-    "image": ""
-  },
-  {
-    "title": "A Sonnet for Another Machine",
-    "source": "OpenAI News",
-    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-    "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-    "ai": false,
-    "added": "2026-12-24T14:58:40+00:00",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&amp;h=900&amp;fit=fill"
-  },
-  {
-    "title": "Embedding-free topic discovery in Google Shopping",
-    "source": "The latest research from Google",
-    "link": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
-    "summary": "Machine Intelligence",
-    "ai": false,
-    "added": "2026-12-24T14:58:40+00:00",
-    "image": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg"
-  },
-  {
-    "title": "An update on OpenAI\u2019s approach to safety cases",
-    "source": "OpenAI News",
-    "link": "https://openai.com/index/openai-safety-cases-update",
-    "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-    "ai": false,
-    "added": "2026-12-24T14:58:40+00:00",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&amp;h=900&amp;fit=fill"
   }
 ]
