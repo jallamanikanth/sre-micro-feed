@@ -1,5 +1,50 @@
 [
   {
+    "title": "Challenge: Run a Local Docker Image in Kubernetes Without a Registry",
+    "source": "iximiuz Labs \u2014 All new posts",
+    "link": "https://labs.iximiuz.com/challenges/run-a-local-docker-image-in-kubernetes-without-a-registry-13cd7abd",
+    "summary": "Scenario You are a platform engineer at a power company. The production Kubernetes cluster is air-gapped: its nodes have no Internet access, and there is no container registry. Today you are releasing an internal application called web-portal . The security...",
+    "ai": false,
+    "added": "2027-01-01T15:56:11+00:00",
+    "image": "https://labs.iximiuz.com/cdn-cgi/image/width=1200,quality=80,fit=scale-down,format=auto/content/files/challenges/run-a-local-docker-image-in-kubernetes-without-a-registry-13cd7abd/__static__/cover.png?v=1798791517221"
+  },
+  {
+    "title": "Kubernetes v1.38: Reporting Node Drain Progress",
+    "source": "Kubernetes Blog",
+    "link": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
+    "summary": "When a Kubernetes administrator runs kubectl drain on a Node, the operation is visible through the command's output. There are also signs that the Node is cordoned and that Pods are being evicted, but there is no clear signal showing when the command...",
+    "ai": false,
+    "added": "2027-01-01T15:56:11+00:00",
+    "image": ""
+  },
+  {
+    "title": "The Hidden Infrastructure of the Internet",
+    "source": "ByteByteGo Newsletter",
+    "link": "https://blog.bytebytego.com/p/the-hidden-infrastructure-of-the",
+    "summary": "In this article, we\u2019re going to look at this hidden layer in detail.",
+    "ai": false,
+    "added": "2027-01-01T15:56:11+00:00",
+    "image": ""
+  },
+  {
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "source": "Hugging Face - Blog",
+    "link": "https://huggingface.co/blog/agentic-resource-discovery",
+    "summary": "(no preview available)",
+    "ai": false,
+    "added": "2027-01-01T15:56:11+00:00",
+    "image": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif"
+  },
+  {
+    "title": "Programmable Flow Protection is now generally available",
+    "source": "Cloudflare Blog",
+    "link": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+    "summary": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs.",
+    "ai": false,
+    "added": "2027-01-01T15:56:11+00:00",
+    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9KRMBNJSAP4GW2JZRCQKMBY.png"
+  },
+  {
     "title": "Best practices for Well-Architected optimization with AWS Ops Agent \u2013 Part 2",
     "source": "AWS Architecture Blog",
     "link": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-2/",
@@ -493,50 +538,5 @@
     "ai": false,
     "added": "2026-12-25T14:58:01+00:00",
     "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/v1796867529/kqenyfxoaoyhzpctpqyq.png"
-  },
-  {
-    "title": "The Different Database Shapes and Why They Exist",
-    "source": "ByteByteGo Newsletter",
-    "link": "https://blog.bytebytego.com/p/the-different-database-shapes-and",
-    "summary": "In this article, we\u2019re going to look at how different types of databases handle this type of problem.",
-    "ai": false,
-    "added": "2026-12-24T20:44:57+00:00",
-    "image": ""
-  },
-  {
-    "title": "Claude Sonnet 5.6 and Opus 5.6 are now on GitLab Duo Agent Platform",
-    "source": "GitLab",
-    "link": "https://about.gitlab.com/blog/claude-opus-and-sonnet-5-6-on-gitlab/",
-    "summary": "What happened: GitLab Duo Agent Platform added Anthropic's Claude Sonnet 5.6 and Opus 5.6 models.\nWhy: To provide tailored AI options for both everyday merge requests and complex, multi-service issues.\nLesson: Matching specific models to task complexity maximizes credit efficiency and code resolution accuracy.\nCategory: AI & SRE",
-    "ai": true,
-    "added": "2026-12-24T20:44:57+00:00",
-    "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/v1797944891/xd1cpkjyoaqaoccnmuc8.jpg"
-  },
-  {
-    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-    "source": "Hugging Face - Blog",
-    "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-    "summary": "(no preview available)",
-    "ai": false,
-    "added": "2026-12-24T20:44:57+00:00",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif"
-  },
-  {
-    "title": "Highlights from Git 2.98",
-    "source": "The GitHub Blog",
-    "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-    "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
-    "ai": false,
-    "added": "2026-12-24T20:44:57+00:00",
-    "image": "https://blog.github.com/media/blog/highlights-from-git-2-98/header.png"
-  },
-  {
-    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-    "source": "Hugging Face - Blog",
-    "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-    "summary": "(no preview available)",
-    "ai": false,
-    "added": "2026-12-24T20:44:57+00:00",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png"
   }
 ]
