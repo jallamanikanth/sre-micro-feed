@@ -1,5 +1,50 @@
 [
   {
+    "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+    "source": "Cloudflare Blog",
+    "link": "https://blog.cloudflare.com/pq-your-domain/",
+    "summary": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for...",
+    "ai": false,
+    "added": "2027-01-02T14:41:43+00:00",
+    "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9GV4W3KJNKQ0B4SMF3PZE28.01M9GV4WVGMWMB9601PFSGEPB1.png"
+  },
+  {
+    "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+    "source": "Netflix TechBlog - Medium",
+    "link": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
+    "summary": "Leo Isikdogan , Adam Davis, Francesco Luigi Giardiello, Benjamin Babcock, Carolyn Soo, Ananya Poddar, Nagendra Kamath, Patrick Hulce, Dao Mi, Pablo Delgado, Joseph McCormick, Paul Debevec Image quality is often reduced to one number: resolution. But in...",
+    "ai": false,
+    "added": "2027-01-02T14:41:43+00:00",
+    "image": ""
+  },
+  {
+    "title": "Speck: We moved the agent, not the work",
+    "source": "Engineering at Slack",
+    "link": "https://slack.engineering/speck-we-moved-the-agent-not-the-work/",
+    "summary": "At Slack, we now do this work in Slack. A task starts as a message, and we plan, write, review, merge and monitor the change in a code channel.",
+    "ai": false,
+    "added": "2027-01-02T14:41:43+00:00",
+    "image": "https://slack.engineering/wp-content/uploads/sites/7/2026/12/speck-blog-featured.png"
+  },
+  {
+    "title": "Blue Collar Security in the Quantum Age",
+    "source": "The Fly Blog",
+    "link": "https://fly.io/blog/post-quantum-blue-collar-security/",
+    "summary": "After the year we\u2019ve all had, post-quantum fear is a fairly fitting theme for December 2026. It\u2019s a hot enough topic that people are turning up in our community forum to tell us they\u2019re going to have to move their workloads off Fly.io because we\u2019re not fully...",
+    "ai": false,
+    "added": "2027-01-02T14:41:43+00:00",
+    "image": "https://fly.io/blog/post-quantum-blue-collar-security/assets/quantum-computer-invaders-looming-over-fleeing-birds-3822.webp"
+  },
+  {
+    "title": "Who decides whether AI-generated code is safe to ship?",
+    "source": "GitLab",
+    "link": "https://about.gitlab.com/blog/ai-generated-code-safe-to-ship/",
+    "summary": "As agents write more of your code, the bottleneck moves from writing changes to trusting them in production. An AI security review by your coding tools might look like the answer: the agent checks its own change for vulnerabilities, fixes what it finds, and...",
+    "ai": false,
+    "added": "2027-01-02T14:41:43+00:00",
+    "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/f_auto,q_auto/Blog/Hero%20Images/3bf016915c4950eeba17077555c07337"
+  },
+  {
     "title": "Challenge: Run a Local Docker Image in Kubernetes Without a Registry",
     "source": "iximiuz Labs \u2014 All new posts",
     "link": "https://labs.iximiuz.com/challenges/run-a-local-docker-image-in-kubernetes-without-a-registry-13cd7abd",
@@ -493,50 +538,5 @@
     "ai": false,
     "added": "2026-12-25T20:43:13+00:00",
     "image": "https://labs.iximiuz.com/og/image/challenges/docker-migrate-nodejs-image-to-distroless/9dafcadc.png"
-  },
-  {
-    "title": "Playground: Docker Sandboxes (sbx)",
-    "source": "iximiuz Labs \u2014 All new posts",
-    "link": "https://labs.iximiuz.com/playgrounds/sbx",
-    "summary": "About This Playground A Linux server with Docker Sandboxes ( sbx ) pre-installed. Every sandbox is a microVM with its own kernel, filesystem, and Docker daemon, and its network traffic goes through a policy-enforcing proxy on the host - a safer place to let...",
-    "ai": false,
-    "added": "2026-12-25T14:58:01+00:00",
-    "image": "https://labs.iximiuz.com/og/image/playgrounds/sbx/4907712b.png"
-  },
-  {
-    "title": "Accelerating Meta\u2019s Migration to Post-Quantum Cryptography",
-    "source": "Engineering at Meta",
-    "link": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
-    "summary": "We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection. Recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption standards, and it makes sense for us...",
-    "ai": false,
-    "added": "2026-12-25T14:58:01+00:00",
-    "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Acclerating-Post-Quantum-Cryptography-Migration-1.png"
-  },
-  {
-    "title": "GPT-Ada helps physicists make progress on decades-old problems",
-    "source": "OpenAI News",
-    "link": "https://openai.com/index/gpt-ada-physics",
-    "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-    "ai": false,
-    "added": "2026-12-25T14:58:01+00:00",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&amp;h=900&amp;fit=fill"
-  },
-  {
-    "title": "The next generation of game development",
-    "source": "OpenAI News",
-    "link": "https://openai.com/index/next-generation-game-development",
-    "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-    "ai": false,
-    "added": "2026-12-25T14:58:01+00:00",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&amp;h=900&amp;fit=fill"
-  },
-  {
-    "title": "What's new in Git 2.98.0?",
-    "source": "GitLab",
-    "link": "https://about.gitlab.com/blog/whats-new-in-git-2-98-0/",
-    "summary": "The Git project released Git 2.98.0 on December 21, 2026. Let's look at some of the highlights of the release, including contributions from the Git team at GitLab. Getting ready for Git 3.0 As we covered in our Git 2.56 article , Git jumps from 2.56 straight...",
-    "ai": false,
-    "added": "2026-12-25T14:58:01+00:00",
-    "image": "https://res.cloudinary.com/about-gitlab-com/image/upload/v1796867529/kqenyfxoaoyhzpctpqyq.png"
   }
 ]

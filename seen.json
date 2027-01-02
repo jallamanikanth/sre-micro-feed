@@ -673,5 +673,10 @@
   "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
   "https://blog.bytebytego.com/p/the-hidden-infrastructure-of-the",
   "https://huggingface.co/blog/agentic-resource-discovery",
-  "https://blog.cloudflare.com/programmable-flow-protection-ga/"
+  "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+  "https://blog.cloudflare.com/pq-your-domain/",
+  "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
+  "https://slack.engineering/speck-we-moved-the-agent-not-the-work/",
+  "https://fly.io/blog/post-quantum-blue-collar-security/",
+  "https://about.gitlab.com/blog/ai-generated-code-safe-to-ship/"
 ]
